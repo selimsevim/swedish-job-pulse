@@ -1,184 +1,176 @@
 {
-  "week": "2026-W48",
-  "last_updated": "2026-11-23T16:57:46Z",
+  "week": "2026-W49",
+  "last_updated": "2026-11-30T17:55:32Z",
   "national_shares": {
-    "RPTn_bxG_ExZ": 0.1727,
-    "NYW6_mP6_vwf": 0.165,
-    "GazW_2TU_kJw": 0.089,
-    "MVqp_eS8_kDZ": 0.0783,
-    "apaJ_2ja_LuF": 0.0638,
-    "6Hq3_tKo_V57": 0.0608,
-    "ASGV_zcE_bWf": 0.0546,
-    "ScKy_FHB_7wT": 0.0494,
-    "bh3H_Y3h_5eD": 0.0494,
-    "yhCP_AqT_tns": 0.0481,
-    "wTEr_CBC_bqh": 0.0478,
-    "j7Cq_ZJe_GkT": 0.0445,
-    "whao_Q6A_ScE": 0.0296,
-    "E7hm_BLq_fqZ": 0.013,
-    "VuuL_7CH_adj": 0.0081,
-    "9puE_nYg_crq": 0.008,
+    "NYW6_mP6_vwf": 0.1699,
+    "RPTn_bxG_ExZ": 0.0906,
+    "GazW_2TU_kJw": 0.0903,
+    "MVqp_eS8_kDZ": 0.0806,
+    "X82t_awd_Qyc": 0.0803,
+    "apaJ_2ja_LuF": 0.062,
+    "6Hq3_tKo_V57": 0.0614,
+    "wTEr_CBC_bqh": 0.0544,
+    "ASGV_zcE_bWf": 0.0527,
+    "bh3H_Y3h_5eD": 0.0481,
+    "ScKy_FHB_7wT": 0.0479,
+    "yhCP_AqT_tns": 0.0474,
+    "j7Cq_ZJe_GkT": 0.0456,
+    "whao_Q6A_ScE": 0.0305,
+    "E7hm_BLq_fqZ": 0.012,
+    "VuuL_7CH_adj": 0.008,
     "kJeN_wmw_9wX": 0.0067,
-    "Uuf1_GMh_Uvw": 0.0058,
-    "PaxQ_o1G_wWH": 0.0036,
-    "bH5L_uXD_ZAX": 0.0019
+    "Uuf1_GMh_Uvw": 0.006,
+    "PaxQ_o1G_wWH": 0.0038,
+    "bH5L_uXD_ZAX": 0.0017
   },
   "regions": [
     {
       "concept_id": "CifL_Rzy_Mku",
       "term": "Stockholms län",
-      "total_ads": 11169,
+      "total_ads": 10827,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 1232,
-          "regional_share": 0.1103,
-          "vs_national": 0.64
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 1335,
-          "regional_share": 0.1195,
+          "count": 1327,
+          "regional_share": 0.1226,
           "vs_national": 0.72
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 1250,
+          "regional_share": 0.1155,
+          "vs_national": 1.27
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 862,
-          "regional_share": 0.0772,
+          "count": 855,
+          "regional_share": 0.079,
           "vs_national": 0.87
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 831,
-          "regional_share": 0.0744,
-          "vs_national": 0.95
+          "count": 851,
+          "regional_share": 0.0786,
+          "vs_national": 0.98
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 1154,
+          "regional_share": 0.1066,
+          "vs_national": 1.33
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 1197,
-          "regional_share": 0.1072,
-          "vs_national": 1.68
+          "count": 1152,
+          "regional_share": 0.1064,
+          "vs_national": 1.72
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 570,
-          "regional_share": 0.051,
-          "vs_national": 0.84
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 741,
-          "regional_share": 0.0663,
-          "vs_national": 1.22
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 593,
-          "regional_share": 0.0531,
-          "vs_national": 1.07
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 543,
-          "regional_share": 0.0486,
-          "vs_national": 0.98
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 524,
-          "regional_share": 0.0469,
-          "vs_national": 0.98
+          "count": 545,
+          "regional_share": 0.0503,
+          "vs_national": 0.82
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 275,
+          "regional_share": 0.0254,
+          "vs_national": 0.47
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 677,
+          "regional_share": 0.0625,
+          "vs_national": 1.19
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 528,
+          "regional_share": 0.0488,
+          "vs_national": 1.01
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 558,
+          "regional_share": 0.0515,
+          "vs_national": 1.08
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 494,
+          "regional_share": 0.0456,
+          "vs_national": 0.96
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 918,
-          "regional_share": 0.0822,
-          "vs_national": 1.85
+          "count": 622,
+          "regional_share": 0.0574,
+          "vs_national": 1.26
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 438,
-          "regional_share": 0.0392,
+          "count": 435,
+          "regional_share": 0.0402,
           "vs_national": 1.32
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 167,
-          "regional_share": 0.015,
-          "vs_national": 1.15
+          "count": 144,
+          "regional_share": 0.0133,
+          "vs_national": 1.11
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 76,
-          "regional_share": 0.0068,
-          "vs_national": 0.84
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 132,
-          "regional_share": 0.0118,
-          "vs_national": 1.48
+          "count": 75,
+          "regional_share": 0.0069,
+          "vs_national": 0.86
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 71,
-          "regional_share": 0.0064,
-          "vs_national": 0.95
+          "count": 67,
+          "regional_share": 0.0062,
+          "vs_national": 0.93
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 112,
-          "regional_share": 0.01,
-          "vs_national": 1.72
+          "count": 104,
+          "regional_share": 0.0096,
+          "vs_national": 1.6
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 58,
-          "regional_share": 0.0052,
-          "vs_national": 1.43
+          "count": 57,
+          "regional_share": 0.0053,
+          "vs_national": 1.38
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 15,
-          "regional_share": 0.0013,
-          "vs_national": 0.72
+          "count": 12,
+          "regional_share": 0.0011,
+          "vs_national": 0.64
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 10257,
-          "top_field": {
-            "term": "Transport, distribution, lager",
-            "vs_national": 2.0
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 10808,
@@ -202,164 +194,164 @@
             "term": "Bygg och anläggning",
             "vs_national": 1.85
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 10827,
+          "top_field": {
+            "term": "Data/IT",
+            "vs_national": 1.72
+          }
         }
       ]
     },
     {
       "concept_id": "zBon_eET_fFU",
       "term": "Uppsala län",
-      "total_ads": 1602,
+      "total_ads": 1604,
       "occupation_fields": [
+        {
+          "concept_id": "NYW6_mP6_vwf",
+          "term": "Hälso- och sjukvård",
+          "count": 442,
+          "regional_share": 0.2756,
+          "vs_national": 1.62
+        },
         {
           "concept_id": "RPTn_bxG_ExZ",
           "term": "Försäljning, inköp, marknadsföring",
           "count": 108,
-          "regional_share": 0.0674,
-          "vs_national": 0.39
-        },
-        {
-          "concept_id": "NYW6_mP6_vwf",
-          "term": "Hälso- och sjukvård",
-          "count": 435,
-          "regional_share": 0.2715,
-          "vs_national": 1.65
+          "regional_share": 0.0673,
+          "vs_national": 0.74
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 186,
-          "regional_share": 0.1161,
-          "vs_national": 1.31
+          "count": 183,
+          "regional_share": 0.1141,
+          "vs_national": 1.26
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 131,
-          "regional_share": 0.0818,
-          "vs_national": 1.04
+          "count": 147,
+          "regional_share": 0.0916,
+          "vs_national": 1.14
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 121,
+          "regional_share": 0.0754,
+          "vs_national": 0.94
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 65,
-          "regional_share": 0.0406,
-          "vs_national": 0.64
+          "count": 57,
+          "regional_share": 0.0355,
+          "vs_national": 0.57
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
           "count": 66,
-          "regional_share": 0.0412,
-          "vs_national": 0.68
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 65,
-          "regional_share": 0.0406,
-          "vs_national": 0.74
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 57,
-          "regional_share": 0.0356,
-          "vs_national": 0.72
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 71,
-          "regional_share": 0.0443,
-          "vs_national": 0.9
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 78,
-          "regional_share": 0.0487,
-          "vs_national": 1.01
+          "regional_share": 0.0411,
+          "vs_national": 0.67
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 43,
-          "regional_share": 0.0268,
-          "vs_national": 0.56
+          "count": 44,
+          "regional_share": 0.0274,
+          "vs_national": 0.5
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 58,
+          "regional_share": 0.0362,
+          "vs_national": 0.69
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 72,
+          "regional_share": 0.0449,
+          "vs_national": 0.93
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 54,
+          "regional_share": 0.0337,
+          "vs_national": 0.7
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 75,
+          "regional_share": 0.0468,
+          "vs_national": 0.99
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 62,
-          "regional_share": 0.0387,
-          "vs_national": 0.87
+          "count": 68,
+          "regional_share": 0.0424,
+          "vs_national": 0.93
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 51,
-          "regional_share": 0.0318,
-          "vs_national": 1.08
+          "count": 46,
+          "regional_share": 0.0287,
+          "vs_national": 0.94
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
           "count": 19,
-          "regional_share": 0.0119,
-          "vs_national": 0.91
+          "regional_share": 0.0118,
+          "vs_national": 0.99
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 14,
-          "regional_share": 0.0087,
-          "vs_national": 1.08
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 6,
-          "regional_share": 0.0037,
-          "vs_national": 0.47
+          "count": 12,
+          "regional_share": 0.0075,
+          "vs_national": 0.93
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 38,
-          "regional_share": 0.0237,
-          "vs_national": 3.55
+          "count": 37,
+          "regional_share": 0.0231,
+          "vs_national": 3.45
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
           "count": 14,
           "regional_share": 0.0087,
-          "vs_national": 1.5
+          "vs_national": 1.45
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 7,
-          "regional_share": 0.0044,
-          "vs_national": 1.2
+          "count": 8,
+          "regional_share": 0.005,
+          "vs_national": 1.31
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 13,
-          "regional_share": 0.0081,
-          "vs_national": 4.38
+          "count": 11,
+          "regional_share": 0.0069,
+          "vs_national": 3.97
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1479,
-          "top_field": {
-            "term": "Militära yrken",
-            "vs_national": 3.45
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1521,
@@ -383,164 +375,164 @@
             "term": "Militära yrken",
             "vs_national": 4.38
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1604,
+          "top_field": {
+            "term": "Militära yrken",
+            "vs_national": 3.97
+          }
         }
       ]
     },
     {
       "concept_id": "s93u_BEb_sx2",
       "term": "Södermanlands län",
-      "total_ads": 1057,
+      "total_ads": 1069,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 62,
-          "regional_share": 0.0587,
-          "vs_national": 0.34
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 254,
-          "regional_share": 0.2403,
+          "count": 265,
+          "regional_share": 0.2479,
           "vs_national": 1.46
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 59,
+          "regional_share": 0.0552,
+          "vs_national": 0.61
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 197,
-          "regional_share": 0.1864,
-          "vs_national": 2.1
+          "count": 97,
+          "regional_share": 0.0907,
+          "vs_national": 1.0
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 96,
+          "regional_share": 0.0898,
+          "vs_national": 1.11
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 79,
+          "regional_share": 0.0739,
+          "vs_national": 0.92
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 15,
-          "regional_share": 0.0142,
-          "vs_national": 0.22
+          "count": 25,
+          "regional_share": 0.0234,
+          "vs_national": 0.38
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 38,
-          "regional_share": 0.036,
-          "vs_national": 0.59
+          "count": 43,
+          "regional_share": 0.0402,
+          "vs_national": 0.66
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 63,
+          "regional_share": 0.0589,
+          "vs_national": 1.08
         },
         {
           "concept_id": "ASGV_zcE_bWf",
           "term": "Transport, distribution, lager",
-          "count": 68,
-          "regional_share": 0.0643,
-          "vs_national": 1.18
+          "count": 75,
+          "regional_share": 0.0702,
+          "vs_national": 1.33
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 52,
+          "regional_share": 0.0486,
+          "vs_national": 1.01
         },
         {
           "concept_id": "ScKy_FHB_7wT",
           "term": "Hotell, restaurang, storhushåll",
           "count": 33,
-          "regional_share": 0.0312,
-          "vs_national": 0.63
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 48,
-          "regional_share": 0.0454,
-          "vs_national": 0.92
+          "regional_share": 0.0309,
+          "vs_national": 0.64
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
-          "count": 62,
-          "regional_share": 0.0587,
-          "vs_national": 1.22
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 73,
-          "regional_share": 0.0691,
-          "vs_national": 1.45
+          "count": 65,
+          "regional_share": 0.0608,
+          "vs_national": 1.28
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 63,
-          "regional_share": 0.0596,
-          "vs_national": 1.34
+          "count": 69,
+          "regional_share": 0.0645,
+          "vs_national": 1.41
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 36,
-          "regional_share": 0.0341,
-          "vs_national": 1.15
+          "count": 37,
+          "regional_share": 0.0346,
+          "vs_national": 1.14
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 12,
-          "regional_share": 0.0114,
-          "vs_national": 0.88
+          "count": 14,
+          "regional_share": 0.0131,
+          "vs_national": 1.09
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 16,
-          "regional_share": 0.0151,
-          "vs_national": 1.88
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 5,
-          "regional_share": 0.0047,
-          "vs_national": 0.59
+          "count": 14,
+          "regional_share": 0.0131,
+          "vs_national": 1.63
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 3,
-          "regional_share": 0.0028,
-          "vs_national": 0.43
+          "count": 5,
+          "regional_share": 0.0047,
+          "vs_national": 0.7
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 6,
-          "regional_share": 0.0057,
-          "vs_national": 0.97
+          "count": 7,
+          "regional_share": 0.0065,
+          "vs_national": 1.09
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 1,
           "regional_share": 0.0009,
-          "vs_national": 0.26
+          "vs_national": 0.25
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
           "count": 1,
           "regional_share": 0.0009,
-          "vs_national": 0.51
+          "vs_national": 0.54
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 951,
-          "top_field": {
-            "term": "Naturbruk",
-            "vs_national": 2.3
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 994,
@@ -564,104 +556,119 @@
             "term": "Yrken med social inriktning",
             "vs_national": 2.1
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1069,
+          "top_field": {
+            "term": "Naturbruk",
+            "vs_national": 1.63
+          }
         }
       ]
     },
     {
       "concept_id": "oLT3_Q9p_3nn",
       "term": "Östergötlands län",
-      "total_ads": 2500,
+      "total_ads": 2578,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 226,
-          "regional_share": 0.0904,
-          "vs_national": 0.52
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 428,
-          "regional_share": 0.1712,
+          "count": 437,
+          "regional_share": 0.1695,
+          "vs_national": 1.0
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 244,
+          "regional_share": 0.0946,
           "vs_national": 1.04
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
+          "count": 173,
+          "regional_share": 0.0671,
+          "vs_national": 0.74
+        },
+        {
+          "concept_id": "MVqp_eS8_kDZ",
+          "term": "Pedagogik",
+          "count": 204,
+          "regional_share": 0.0791,
+          "vs_national": 0.98
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 226,
+          "regional_share": 0.0877,
+          "vs_national": 1.09
+        },
+        {
+          "concept_id": "apaJ_2ja_LuF",
+          "term": "Data/IT",
+          "count": 272,
+          "regional_share": 0.1055,
+          "vs_national": 1.7
+        },
+        {
+          "concept_id": "6Hq3_tKo_V57",
+          "term": "Yrken med teknisk inriktning",
+          "count": 357,
+          "regional_share": 0.1385,
+          "vs_national": 2.26
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 226,
+          "regional_share": 0.0877,
+          "vs_national": 1.61
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 150,
+          "regional_share": 0.0582,
+          "vs_national": 1.1
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 147,
+          "regional_share": 0.057,
+          "vs_national": 1.19
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 57,
+          "regional_share": 0.0221,
+          "vs_national": 0.46
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
           "count": 0,
           "regional_share": 0.0,
           "vs_national": 0.0
         },
         {
-          "concept_id": "MVqp_eS8_kDZ",
-          "term": "Pedagogik",
-          "count": 362,
-          "regional_share": 0.1448,
-          "vs_national": 1.85
-        },
-        {
-          "concept_id": "apaJ_2ja_LuF",
-          "term": "Data/IT",
-          "count": 264,
-          "regional_share": 0.1056,
-          "vs_national": 1.65
-        },
-        {
-          "concept_id": "6Hq3_tKo_V57",
-          "term": "Yrken med teknisk inriktning",
-          "count": 328,
-          "regional_share": 0.1312,
-          "vs_national": 2.16
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 143,
-          "regional_share": 0.0572,
-          "vs_national": 1.05
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 61,
-          "regional_share": 0.0244,
-          "vs_national": 0.49
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 139,
-          "regional_share": 0.0556,
-          "vs_national": 1.13
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 101,
-          "regional_share": 0.0404,
-          "vs_national": 0.84
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 122,
-          "regional_share": 0.0488,
-          "vs_national": 1.02
-        },
-        {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 81,
-          "regional_share": 0.0324,
-          "vs_national": 0.73
+          "count": 82,
+          "regional_share": 0.0318,
+          "vs_national": 0.7
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 53,
-          "regional_share": 0.0212,
-          "vs_national": 0.72
+          "count": 59,
+          "regional_share": 0.0229,
+          "vs_national": 0.75
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
@@ -674,15 +681,8 @@
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
           "count": 19,
-          "regional_share": 0.0076,
-          "vs_national": 0.94
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 24,
-          "regional_share": 0.0096,
-          "vs_national": 1.2
+          "regional_share": 0.0074,
+          "vs_national": 0.92
         },
         {
           "concept_id": "kJeN_wmw_9wX",
@@ -694,34 +694,26 @@
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 14,
-          "regional_share": 0.0056,
-          "vs_national": 0.96
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 5,
-          "regional_share": 0.002,
-          "vs_national": 0.55
+          "regional_share": 0.0019,
+          "vs_national": 0.51
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 6,
-          "regional_share": 0.0024,
-          "vs_national": 1.3
+          "count": 7,
+          "regional_share": 0.0027,
+          "vs_national": 1.57
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 2179,
-          "top_field": {
-            "term": "Yrken med teknisk inriktning",
-            "vs_national": 2.0
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 2220,
@@ -745,146 +737,154 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 2.16
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 2578,
+          "top_field": {
+            "term": "Yrken med teknisk inriktning",
+            "vs_national": 2.26
+          }
         }
       ]
     },
     {
       "concept_id": "MtbE_xWT_eMi",
       "term": "Jönköpings län",
-      "total_ads": 1952,
+      "total_ads": 2004,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 156,
-          "regional_share": 0.0799,
-          "vs_national": 0.46
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 376,
-          "regional_share": 0.1926,
-          "vs_national": 1.17
+          "count": 377,
+          "regional_share": 0.1881,
+          "vs_national": 1.11
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 273,
+          "regional_share": 0.1362,
+          "vs_national": 1.5
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 173,
-          "regional_share": 0.0886,
-          "vs_national": 1.0
+          "count": 187,
+          "regional_share": 0.0933,
+          "vs_national": 1.03
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 129,
-          "regional_share": 0.0661,
-          "vs_national": 0.84
+          "count": 148,
+          "regional_share": 0.0739,
+          "vs_national": 0.92
         },
         {
-          "concept_id": "apaJ_2ja_LuF",
-          "term": "Data/IT",
-          "count": 84,
-          "regional_share": 0.043,
-          "vs_national": 0.67
-        },
-        {
-          "concept_id": "6Hq3_tKo_V57",
-          "term": "Yrken med teknisk inriktning",
-          "count": 391,
-          "regional_share": 0.2003,
-          "vs_national": 3.29
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 158,
-          "regional_share": 0.0809,
-          "vs_national": 1.48
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 69,
-          "regional_share": 0.0353,
-          "vs_national": 0.72
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 79,
-          "regional_share": 0.0405,
-          "vs_national": 0.82
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 120,
-          "regional_share": 0.0615,
-          "vs_national": 1.28
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
           "count": 0,
           "regional_share": 0.0,
           "vs_national": 0.0
         },
         {
+          "concept_id": "apaJ_2ja_LuF",
+          "term": "Data/IT",
+          "count": 81,
+          "regional_share": 0.0404,
+          "vs_national": 0.65
+        },
+        {
+          "concept_id": "6Hq3_tKo_V57",
+          "term": "Yrken med teknisk inriktning",
+          "count": 112,
+          "regional_share": 0.0559,
+          "vs_national": 0.91
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 282,
+          "regional_share": 0.1407,
+          "vs_national": 2.59
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 155,
+          "regional_share": 0.0773,
+          "vs_national": 1.47
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 83,
+          "regional_share": 0.0414,
+          "vs_national": 0.86
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 71,
+          "regional_share": 0.0354,
+          "vs_national": 0.74
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 124,
+          "regional_share": 0.0619,
+          "vs_national": 1.3
+        },
+        {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 53,
-          "regional_share": 0.0272,
-          "vs_national": 0.61
+          "count": 57,
+          "regional_share": 0.0284,
+          "vs_national": 0.62
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 50,
-          "regional_share": 0.0256,
+          "count": 53,
+          "regional_share": 0.0264,
           "vs_national": 0.87
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 25,
-          "regional_share": 0.0128,
-          "vs_national": 0.99
+          "count": 23,
+          "regional_share": 0.0115,
+          "vs_national": 0.96
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 7,
-          "regional_share": 0.0036,
-          "vs_national": 0.44
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 22,
-          "regional_share": 0.0113,
-          "vs_national": 1.41
+          "count": 8,
+          "regional_share": 0.004,
+          "vs_national": 0.5
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 6,
+          "regional_share": 0.003,
+          "vs_national": 0.45
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 8,
-          "regional_share": 0.0041,
-          "vs_national": 0.7
+          "count": 11,
+          "regional_share": 0.0055,
+          "vs_national": 0.91
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 7,
-          "regional_share": 0.0036,
-          "vs_national": 0.99
+          "count": 10,
+          "regional_share": 0.005,
+          "vs_national": 1.31
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
@@ -895,14 +895,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1759,
-          "top_field": {
-            "term": "Industriell tillverkning",
-            "vs_national": 2.75
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1842,
@@ -926,146 +918,154 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 3.29
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 2004,
+          "top_field": {
+            "term": "Industriell tillverkning",
+            "vs_national": 2.59
+          }
         }
       ]
     },
     {
       "concept_id": "tF3y_MF9_h5G",
       "term": "Kronobergs län",
-      "total_ads": 871,
+      "total_ads": 875,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 58,
-          "regional_share": 0.0666,
-          "vs_national": 0.39
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 157,
-          "regional_share": 0.1803,
-          "vs_national": 1.09
+          "count": 151,
+          "regional_share": 0.1726,
+          "vs_national": 1.02
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 66,
+          "regional_share": 0.0754,
+          "vs_national": 0.83
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 75,
-          "regional_share": 0.0861,
-          "vs_national": 0.97
+          "count": 79,
+          "regional_share": 0.0903,
+          "vs_national": 1.0
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 82,
-          "regional_share": 0.0941,
-          "vs_national": 1.2
+          "count": 90,
+          "regional_share": 0.1029,
+          "vs_national": 1.28
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 67,
+          "regional_share": 0.0766,
+          "vs_national": 0.95
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 29,
-          "regional_share": 0.0333,
-          "vs_national": 0.52
+          "count": 27,
+          "regional_share": 0.0309,
+          "vs_national": 0.5
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 45,
-          "regional_share": 0.0517,
-          "vs_national": 0.85
+          "count": 46,
+          "regional_share": 0.0526,
+          "vs_national": 0.86
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 120,
+          "regional_share": 0.1371,
+          "vs_national": 2.52
         },
         {
           "concept_id": "ASGV_zcE_bWf",
           "term": "Transport, distribution, lager",
-          "count": 69,
-          "regional_share": 0.0792,
-          "vs_national": 1.45
+          "count": 72,
+          "regional_share": 0.0823,
+          "vs_national": 1.56
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 56,
+          "regional_share": 0.064,
+          "vs_national": 1.33
         },
         {
           "concept_id": "ScKy_FHB_7wT",
           "term": "Hotell, restaurang, storhushåll",
           "count": 40,
-          "regional_share": 0.0459,
-          "vs_national": 0.93
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 59,
-          "regional_share": 0.0677,
-          "vs_national": 1.37
+          "regional_share": 0.0457,
+          "vs_national": 0.95
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
           "count": 29,
-          "regional_share": 0.0333,
-          "vs_national": 0.69
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 129,
-          "regional_share": 0.1481,
-          "vs_national": 3.1
+          "regional_share": 0.0331,
+          "vs_national": 0.7
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 19,
-          "regional_share": 0.0218,
-          "vs_national": 0.49
+          "count": 22,
+          "regional_share": 0.0251,
+          "vs_national": 0.55
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 13,
-          "regional_share": 0.0149,
-          "vs_national": 0.5
+          "count": 11,
+          "regional_share": 0.0126,
+          "vs_national": 0.41
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 12,
-          "regional_share": 0.0138,
-          "vs_national": 1.06
+          "count": 9,
+          "regional_share": 0.0103,
+          "vs_national": 0.86
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
           "count": 8,
-          "regional_share": 0.0092,
+          "regional_share": 0.0091,
           "vs_national": 1.14
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 5,
-          "regional_share": 0.0057,
-          "vs_national": 0.72
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 1,
+          "regional_share": 0.0011,
+          "vs_national": 0.17
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
           "count": 1,
           "regional_share": 0.0011,
-          "vs_national": 0.2
+          "vs_national": 0.19
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 6,
-          "regional_share": 0.0069,
-          "vs_national": 1.89
+          "count": 4,
+          "regional_share": 0.0046,
+          "vs_national": 1.2
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
@@ -1076,14 +1076,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 833,
-          "top_field": {
-            "term": "Industriell tillverkning",
-            "vs_national": 3.25
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 855,
@@ -1107,146 +1099,154 @@
             "term": "Industriell tillverkning",
             "vs_national": 3.1
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 875,
+          "top_field": {
+            "term": "Industriell tillverkning",
+            "vs_national": 2.52
+          }
         }
       ]
     },
     {
       "concept_id": "9QUH_2bb_6Np",
       "term": "Kalmar län",
-      "total_ads": 830,
+      "total_ads": 828,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 110,
-          "regional_share": 0.1325,
-          "vs_national": 0.77
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 190,
-          "regional_share": 0.2289,
-          "vs_national": 1.39
+          "count": 207,
+          "regional_share": 0.25,
+          "vs_national": 1.47
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 62,
+          "regional_share": 0.0749,
+          "vs_national": 0.83
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 93,
-          "regional_share": 0.112,
-          "vs_national": 1.26
+          "count": 89,
+          "regional_share": 0.1075,
+          "vs_national": 1.19
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 52,
-          "regional_share": 0.0627,
-          "vs_national": 0.8
+          "count": 53,
+          "regional_share": 0.064,
+          "vs_national": 0.79
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 61,
+          "regional_share": 0.0737,
+          "vs_national": 0.92
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 22,
-          "regional_share": 0.0265,
-          "vs_national": 0.42
+          "count": 25,
+          "regional_share": 0.0302,
+          "vs_national": 0.49
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
           "count": 48,
-          "regional_share": 0.0578,
-          "vs_national": 0.95
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 23,
-          "regional_share": 0.0277,
-          "vs_national": 0.51
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 45,
-          "regional_share": 0.0542,
-          "vs_national": 1.1
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 46,
-          "regional_share": 0.0554,
-          "vs_national": 1.15
+          "regional_share": 0.058,
+          "vs_national": 0.94
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
           "count": 46,
-          "regional_share": 0.0554,
-          "vs_national": 1.16
+          "regional_share": 0.0556,
+          "vs_national": 1.02
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 19,
+          "regional_share": 0.0229,
+          "vs_national": 0.44
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 41,
+          "regional_share": 0.0495,
+          "vs_national": 1.03
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 49,
+          "regional_share": 0.0592,
+          "vs_national": 1.24
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 42,
+          "regional_share": 0.0507,
+          "vs_national": 1.07
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 21,
-          "regional_share": 0.0253,
-          "vs_national": 0.57
+          "count": 23,
+          "regional_share": 0.0278,
+          "vs_national": 0.61
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 35,
-          "regional_share": 0.0422,
-          "vs_national": 1.42
+          "count": 38,
+          "regional_share": 0.0459,
+          "vs_national": 1.51
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
           "count": 15,
           "regional_share": 0.0181,
-          "vs_national": 1.39
+          "vs_national": 1.51
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 19,
-          "regional_share": 0.0229,
-          "vs_national": 2.84
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 7,
-          "regional_share": 0.0084,
-          "vs_national": 1.06
+          "count": 21,
+          "regional_share": 0.0254,
+          "vs_national": 3.15
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 3,
-          "regional_share": 0.0036,
-          "vs_national": 0.54
+          "count": 2,
+          "regional_share": 0.0024,
+          "vs_national": 0.36
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
           "count": 3,
           "regional_share": 0.0036,
-          "vs_national": 0.62
+          "vs_national": 0.6
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 5,
-          "regional_share": 0.006,
-          "vs_national": 1.66
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
@@ -1257,14 +1257,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 724,
-          "top_field": {
-            "term": "Pedagogik",
-            "vs_national": 2.84
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 758,
@@ -1288,125 +1280,133 @@
             "term": "Naturbruk",
             "vs_national": 2.84
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 828,
+          "top_field": {
+            "term": "Naturbruk",
+            "vs_national": 3.15
+          }
         }
       ]
     },
     {
       "concept_id": "K8iD_VQv_2BA",
       "term": "Gotlands län",
-      "total_ads": 234,
+      "total_ads": 224,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 11,
-          "regional_share": 0.047,
-          "vs_national": 0.27
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 81,
-          "regional_share": 0.3462,
-          "vs_national": 2.1
+          "count": 77,
+          "regional_share": 0.3438,
+          "vs_national": 2.02
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 9,
+          "regional_share": 0.0402,
+          "vs_national": 0.44
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 47,
+          "count": 45,
           "regional_share": 0.2009,
-          "vs_national": 2.26
+          "vs_national": 2.22
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 23,
-          "regional_share": 0.0983,
-          "vs_national": 1.25
+          "count": 22,
+          "regional_share": 0.0982,
+          "vs_national": 1.22
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 10,
+          "regional_share": 0.0446,
+          "vs_national": 0.56
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 2,
-          "regional_share": 0.0085,
-          "vs_national": 0.13
+          "count": 1,
+          "regional_share": 0.0045,
+          "vs_national": 0.07
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 1,
-          "regional_share": 0.0043,
-          "vs_national": 0.07
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 10,
-          "regional_share": 0.0427,
-          "vs_national": 0.78
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 6,
-          "regional_share": 0.0256,
-          "vs_national": 0.52
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 20,
-          "regional_share": 0.0855,
-          "vs_national": 1.73
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 7,
-          "regional_share": 0.0299,
-          "vs_national": 0.62
+          "count": 2,
+          "regional_share": 0.0089,
+          "vs_national": 0.15
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 3,
-          "regional_share": 0.0128,
-          "vs_national": 0.27
+          "count": 2,
+          "regional_share": 0.0089,
+          "vs_national": 0.16
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 11,
+          "regional_share": 0.0491,
+          "vs_national": 0.93
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 16,
+          "regional_share": 0.0714,
+          "vs_national": 1.49
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 9,
+          "regional_share": 0.0402,
+          "vs_national": 0.84
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 8,
+          "regional_share": 0.0357,
+          "vs_national": 0.75
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
           "count": 5,
-          "regional_share": 0.0214,
-          "vs_national": 0.48
+          "regional_share": 0.0223,
+          "vs_national": 0.49
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
           "count": 4,
-          "regional_share": 0.0171,
-          "vs_national": 0.58
+          "regional_share": 0.0179,
+          "vs_national": 0.59
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 3,
-          "regional_share": 0.0128,
-          "vs_national": 0.99
+          "count": 2,
+          "regional_share": 0.0089,
+          "vs_national": 0.74
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 4,
-          "regional_share": 0.0171,
-          "vs_national": 2.12
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 1,
-          "regional_share": 0.0043,
-          "vs_national": 0.53
+          "count": 7,
+          "regional_share": 0.0312,
+          "vs_national": 3.88
         },
         {
           "concept_id": "kJeN_wmw_9wX",
@@ -1426,7 +1426,7 @@
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 1,
-          "regional_share": 0.0043,
+          "regional_share": 0.0045,
           "vs_national": 1.17
         },
         {
@@ -1438,14 +1438,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 209,
-          "top_field": {
-            "term": "Naturbruk",
-            "vs_national": 4.18
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 219,
@@ -1469,139 +1461,147 @@
             "term": "Yrken med social inriktning",
             "vs_national": 2.26
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 224,
+          "top_field": {
+            "term": "Naturbruk",
+            "vs_national": 3.88
+          }
         }
       ]
     },
     {
       "concept_id": "DQZd_uYs_oKb",
       "term": "Blekinge län",
-      "total_ads": 603,
+      "total_ads": 594,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 42,
-          "regional_share": 0.0697,
-          "vs_national": 0.4
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 100,
-          "regional_share": 0.1658,
-          "vs_national": 1.01
+          "count": 98,
+          "regional_share": 0.165,
+          "vs_national": 0.97
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 50,
+          "regional_share": 0.0842,
+          "vs_national": 0.93
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 80,
-          "regional_share": 0.1327,
-          "vs_national": 1.49
+          "count": 77,
+          "regional_share": 0.1296,
+          "vs_national": 1.44
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 50,
-          "regional_share": 0.0829,
-          "vs_national": 1.06
+          "count": 46,
+          "regional_share": 0.0774,
+          "vs_national": 0.96
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 42,
+          "regional_share": 0.0707,
+          "vs_national": 0.88
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 18,
-          "regional_share": 0.0299,
-          "vs_national": 0.47
+          "count": 24,
+          "regional_share": 0.0404,
+          "vs_national": 0.65
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 61,
-          "regional_share": 0.1012,
-          "vs_national": 1.66
+          "count": 109,
+          "regional_share": 0.1835,
+          "vs_national": 2.99
         },
         {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
           "count": 0,
           "regional_share": 0.0,
           "vs_national": 0.0
         },
         {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 36,
-          "regional_share": 0.0597,
-          "vs_national": 1.21
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 18,
+          "regional_share": 0.0303,
+          "vs_national": 0.57
         },
         {
           "concept_id": "bh3H_Y3h_5eD",
           "term": "Chefer och verksamhetsledare",
-          "count": 32,
-          "regional_share": 0.0531,
-          "vs_national": 1.07
+          "count": 30,
+          "regional_share": 0.0505,
+          "vs_national": 1.05
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 37,
+          "regional_share": 0.0623,
+          "vs_national": 1.3
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
-          "count": 51,
-          "regional_share": 0.0846,
-          "vs_national": 1.76
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 37,
-          "regional_share": 0.0614,
-          "vs_national": 1.28
+          "count": 30,
+          "regional_share": 0.0505,
+          "vs_national": 1.06
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
           "count": 22,
-          "regional_share": 0.0365,
-          "vs_national": 0.82
+          "regional_share": 0.037,
+          "vs_national": 0.81
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 8,
-          "regional_share": 0.0133,
-          "vs_national": 0.45
+          "count": 10,
+          "regional_share": 0.0168,
+          "vs_national": 0.55
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 10,
-          "regional_share": 0.0166,
-          "vs_national": 1.28
+          "count": 6,
+          "regional_share": 0.0101,
+          "vs_national": 0.84
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 11,
-          "regional_share": 0.0182,
-          "vs_national": 2.26
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 2,
-          "regional_share": 0.0033,
-          "vs_national": 0.41
+          "count": 10,
+          "regional_share": 0.0168,
+          "vs_national": 2.09
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 2,
-          "regional_share": 0.0033,
-          "vs_national": 0.5
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
           "count": 2,
-          "regional_share": 0.0033,
-          "vs_national": 0.57
+          "regional_share": 0.0034,
+          "vs_national": 0.56
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
@@ -1613,20 +1613,12 @@
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 18,
-          "regional_share": 0.0299,
-          "vs_national": 16.11
+          "count": 14,
+          "regional_share": 0.0236,
+          "vs_national": 13.66
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 564,
-          "top_field": {
-            "term": "Militära yrken",
-            "vs_national": 15.61
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 621,
@@ -1650,164 +1642,164 @@
             "term": "Militära yrken",
             "vs_national": 16.11
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 594,
+          "top_field": {
+            "term": "Militära yrken",
+            "vs_national": 13.66
+          }
         }
       ]
     },
     {
       "concept_id": "CaRE_1nn_cSU",
       "term": "Skåne län",
-      "total_ads": 4742,
+      "total_ads": 4648,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 453,
-          "regional_share": 0.0955,
-          "vs_national": 0.55
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 874,
-          "regional_share": 0.1843,
-          "vs_national": 1.12
+          "count": 862,
+          "regional_share": 0.1855,
+          "vs_national": 1.09
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 459,
+          "regional_share": 0.0988,
+          "vs_national": 1.09
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 478,
-          "regional_share": 0.1008,
-          "vs_national": 1.13
+          "count": 486,
+          "regional_share": 0.1046,
+          "vs_national": 1.16
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 462,
-          "regional_share": 0.0974,
-          "vs_national": 1.24
+          "count": 453,
+          "regional_share": 0.0975,
+          "vs_national": 1.21
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 405,
+          "regional_share": 0.0871,
+          "vs_national": 1.09
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 253,
-          "regional_share": 0.0534,
-          "vs_national": 0.84
+          "count": 222,
+          "regional_share": 0.0478,
+          "vs_national": 0.77
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 229,
-          "regional_share": 0.0483,
-          "vs_national": 0.79
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 310,
-          "regional_share": 0.0654,
-          "vs_national": 1.2
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 245,
-          "regional_share": 0.0517,
-          "vs_national": 1.05
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 236,
-          "regional_share": 0.0498,
-          "vs_national": 1.01
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 234,
-          "regional_share": 0.0493,
-          "vs_national": 1.03
+          "count": 240,
+          "regional_share": 0.0516,
+          "vs_national": 0.84
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 213,
-          "regional_share": 0.0449,
-          "vs_national": 0.94
+          "count": 217,
+          "regional_share": 0.0467,
+          "vs_national": 0.86
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 271,
+          "regional_share": 0.0583,
+          "vs_national": 1.11
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 232,
+          "regional_share": 0.0499,
+          "vs_national": 1.04
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 230,
+          "regional_share": 0.0495,
+          "vs_national": 1.03
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 240,
+          "regional_share": 0.0516,
+          "vs_national": 1.09
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 179,
-          "regional_share": 0.0377,
-          "vs_national": 0.85
+          "count": 182,
+          "regional_share": 0.0392,
+          "vs_national": 0.86
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 134,
-          "regional_share": 0.0283,
-          "vs_national": 0.95
+          "count": 143,
+          "regional_share": 0.0308,
+          "vs_national": 1.01
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 56,
-          "regional_share": 0.0118,
-          "vs_national": 0.91
+          "count": 50,
+          "regional_share": 0.0108,
+          "vs_national": 0.9
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 48,
-          "regional_share": 0.0101,
-          "vs_national": 1.26
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 33,
-          "regional_share": 0.007,
-          "vs_national": 0.87
+          "count": 50,
+          "regional_share": 0.0108,
+          "vs_national": 1.34
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 27,
-          "regional_share": 0.0057,
-          "vs_national": 0.85
+          "count": 26,
+          "regional_share": 0.0056,
+          "vs_national": 0.84
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 30,
-          "regional_share": 0.0063,
-          "vs_national": 1.09
+          "count": 28,
+          "regional_share": 0.006,
+          "vs_national": 1.0
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 23,
-          "regional_share": 0.0049,
-          "vs_national": 1.33
+          "count": 18,
+          "regional_share": 0.0039,
+          "vs_national": 1.02
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 1,
+          "regional_share": 0.0002,
+          "vs_national": 0.12
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 4248,
-          "top_field": {
-            "term": "Försäljning, inköp, marknadsföring",
-            "vs_national": 2.11
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 4416,
@@ -1831,164 +1823,164 @@
             "term": "Hantverk",
             "vs_national": 1.33
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 4648,
+          "top_field": {
+            "term": "Naturbruk",
+            "vs_national": 1.34
+          }
         }
       ]
     },
     {
       "concept_id": "wjee_qH2_yb6",
       "term": "Hallands län",
-      "total_ads": 1031,
+      "total_ads": 1034,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 93,
-          "regional_share": 0.0902,
-          "vs_national": 0.52
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 175,
-          "regional_share": 0.1697,
-          "vs_national": 1.03
+          "count": 189,
+          "regional_share": 0.1828,
+          "vs_national": 1.08
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 85,
+          "regional_share": 0.0822,
+          "vs_national": 0.91
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 238,
-          "regional_share": 0.2308,
-          "vs_national": 2.6
+          "count": 111,
+          "regional_share": 0.1074,
+          "vs_national": 1.19
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 117,
+          "regional_share": 0.1132,
+          "vs_national": 1.4
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 62,
+          "regional_share": 0.06,
+          "vs_national": 0.75
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
           "count": 19,
           "regional_share": 0.0184,
-          "vs_national": 0.29
+          "vs_national": 0.3
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 36,
-          "regional_share": 0.0349,
-          "vs_national": 0.57
+          "count": 35,
+          "regional_share": 0.0338,
+          "vs_national": 0.55
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 75,
+          "regional_share": 0.0725,
+          "vs_national": 1.33
         },
         {
           "concept_id": "ASGV_zcE_bWf",
           "term": "Transport, distribution, lager",
           "count": 57,
-          "regional_share": 0.0553,
-          "vs_national": 1.01
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 73,
-          "regional_share": 0.0708,
-          "vs_national": 1.43
+          "regional_share": 0.0551,
+          "vs_national": 1.05
         },
         {
           "concept_id": "bh3H_Y3h_5eD",
           "term": "Chefer och verksamhetsledare",
-          "count": 54,
-          "regional_share": 0.0524,
-          "vs_national": 1.06
+          "count": 51,
+          "regional_share": 0.0493,
+          "vs_national": 1.03
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 76,
+          "regional_share": 0.0735,
+          "vs_national": 1.53
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
-          "count": 55,
-          "regional_share": 0.0533,
-          "vs_national": 1.11
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 135,
-          "regional_share": 0.1309,
-          "vs_national": 2.74
+          "count": 46,
+          "regional_share": 0.0445,
+          "vs_national": 0.94
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 63,
+          "regional_share": 0.0609,
+          "vs_national": 1.34
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 46,
-          "regional_share": 0.0446,
-          "vs_national": 1.51
+          "count": 51,
+          "regional_share": 0.0493,
+          "vs_national": 1.62
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 11,
-          "regional_share": 0.0107,
-          "vs_national": 0.82
+          "count": 8,
+          "regional_share": 0.0077,
+          "vs_national": 0.65
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 9,
-          "regional_share": 0.0087,
-          "vs_national": 1.08
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 5,
-          "regional_share": 0.0048,
-          "vs_national": 0.61
+          "count": 8,
+          "regional_share": 0.0077,
+          "vs_national": 0.96
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 5,
-          "regional_share": 0.0048,
-          "vs_national": 0.73
+          "count": 2,
+          "regional_share": 0.0019,
+          "vs_national": 0.29
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 6,
-          "regional_share": 0.0058,
-          "vs_national": 1.0
+          "count": 7,
+          "regional_share": 0.0068,
+          "vs_national": 1.13
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 4,
           "regional_share": 0.0039,
-          "vs_national": 1.07
+          "vs_national": 1.02
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 3,
-          "regional_share": 0.0029,
-          "vs_national": 1.57
+          "count": 4,
+          "regional_share": 0.0039,
+          "vs_national": 2.24
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 985,
-          "top_field": {
-            "term": "Pedagogik",
-            "vs_national": 2.73
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1016,
@@ -2012,164 +2004,164 @@
             "term": "Industriell tillverkning",
             "vs_national": 2.74
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1034,
+          "top_field": {
+            "term": "Militära yrken",
+            "vs_national": 2.24
+          }
         }
       ]
     },
     {
       "concept_id": "zdoY_6u5_Krt",
       "term": "Västra Götalands län",
-      "total_ads": 6666,
+      "total_ads": 6718,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 636,
-          "regional_share": 0.0954,
-          "vs_national": 0.55
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 895,
-          "regional_share": 0.1343,
-          "vs_national": 0.81
+          "count": 946,
+          "regional_share": 0.1408,
+          "vs_national": 0.83
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 651,
+          "regional_share": 0.0969,
+          "vs_national": 1.07
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 661,
-          "regional_share": 0.0992,
-          "vs_national": 1.11
+          "count": 686,
+          "regional_share": 0.1021,
+          "vs_national": 1.13
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 550,
+          "count": 554,
           "regional_share": 0.0825,
-          "vs_national": 1.05
+          "vs_national": 1.02
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 491,
+          "regional_share": 0.0731,
+          "vs_national": 0.91
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 548,
-          "regional_share": 0.0822,
-          "vs_national": 1.29
+          "count": 540,
+          "regional_share": 0.0804,
+          "vs_national": 1.3
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 432,
-          "regional_share": 0.0648,
-          "vs_national": 1.07
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 383,
-          "regional_share": 0.0575,
-          "vs_national": 1.05
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 378,
-          "regional_share": 0.0567,
-          "vs_national": 1.15
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 366,
-          "regional_share": 0.0549,
-          "vs_national": 1.11
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 370,
-          "regional_share": 0.0555,
-          "vs_national": 1.15
+          "count": 424,
+          "regional_share": 0.0631,
+          "vs_national": 1.03
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 411,
-          "regional_share": 0.0617,
-          "vs_national": 1.29
+          "count": 399,
+          "regional_share": 0.0594,
+          "vs_national": 1.09
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 376,
+          "regional_share": 0.056,
+          "vs_national": 1.06
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 351,
+          "regional_share": 0.0522,
+          "vs_national": 1.09
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 377,
+          "regional_share": 0.0561,
+          "vs_national": 1.17
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 375,
+          "regional_share": 0.0558,
+          "vs_national": 1.18
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 314,
-          "regional_share": 0.0471,
+          "count": 324,
+          "regional_share": 0.0482,
           "vs_national": 1.06
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 178,
-          "regional_share": 0.0267,
-          "vs_national": 0.9
+          "count": 180,
+          "regional_share": 0.0268,
+          "vs_national": 0.88
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 82,
-          "regional_share": 0.0123,
-          "vs_national": 0.95
+          "count": 76,
+          "regional_share": 0.0113,
+          "vs_national": 0.94
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 38,
-          "regional_share": 0.0057,
-          "vs_national": 0.71
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 33,
-          "regional_share": 0.005,
-          "vs_national": 0.62
+          "count": 37,
+          "regional_share": 0.0055,
+          "vs_national": 0.68
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 39,
-          "regional_share": 0.0059,
-          "vs_national": 0.88
+          "count": 43,
+          "regional_share": 0.0064,
+          "vs_national": 0.96
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 27,
-          "regional_share": 0.0041,
-          "vs_national": 0.7
+          "count": 32,
+          "regional_share": 0.0048,
+          "vs_national": 0.79
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 29,
-          "regional_share": 0.0044,
-          "vs_national": 1.2
+          "count": 38,
+          "regional_share": 0.0057,
+          "vs_national": 1.48
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 18,
-          "regional_share": 0.0027,
-          "vs_national": 1.46
+          "count": 15,
+          "regional_share": 0.0022,
+          "vs_national": 1.29
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 6362,
-          "top_field": {
-            "term": "Industriell tillverkning",
-            "vs_national": 1.33
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 6569,
@@ -2193,83 +2185,70 @@
             "term": "Militära yrken",
             "vs_national": 1.46
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 6718,
+          "top_field": {
+            "term": "Hantverk",
+            "vs_national": 1.48
+          }
         }
       ]
     },
     {
       "concept_id": "EVVp_h6U_GSZ",
       "term": "Värmlands län",
-      "total_ads": 877,
+      "total_ads": 932,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 91,
-          "regional_share": 0.1038,
-          "vs_national": 0.6
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 188,
-          "regional_share": 0.2144,
-          "vs_national": 1.3
+          "count": 214,
+          "regional_share": 0.2296,
+          "vs_national": 1.35
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 98,
+          "regional_share": 0.1052,
+          "vs_national": 1.16
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 93,
-          "regional_share": 0.106,
-          "vs_national": 1.19
+          "count": 111,
+          "regional_share": 0.1191,
+          "vs_national": 1.32
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 71,
-          "regional_share": 0.081,
-          "vs_national": 1.03
+          "count": 68,
+          "regional_share": 0.073,
+          "vs_national": 0.91
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 72,
+          "regional_share": 0.0773,
+          "vs_national": 0.96
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
           "count": 25,
-          "regional_share": 0.0285,
-          "vs_national": 0.45
+          "regional_share": 0.0268,
+          "vs_national": 0.43
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 117,
-          "regional_share": 0.1334,
-          "vs_national": 2.19
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 27,
-          "regional_share": 0.0308,
-          "vs_national": 0.56
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 70,
-          "regional_share": 0.0798,
-          "vs_national": 1.62
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 48,
-          "regional_share": 0.0547,
-          "vs_national": 1.11
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 43,
-          "regional_share": 0.049,
-          "vs_national": 1.02
+          "count": 114,
+          "regional_share": 0.1223,
+          "vs_national": 1.99
         },
         {
           "concept_id": "wTEr_CBC_bqh",
@@ -2279,46 +2258,67 @@
           "vs_national": 0.0
         },
         {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 29,
+          "regional_share": 0.0311,
+          "vs_national": 0.59
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 49,
+          "regional_share": 0.0526,
+          "vs_national": 1.09
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 61,
+          "regional_share": 0.0655,
+          "vs_national": 1.37
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 41,
+          "regional_share": 0.044,
+          "vs_national": 0.93
+        },
+        {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 34,
-          "regional_share": 0.0388,
-          "vs_national": 0.87
+          "count": 32,
+          "regional_share": 0.0343,
+          "vs_national": 0.75
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 24,
-          "regional_share": 0.0274,
-          "vs_national": 0.92
+          "count": 28,
+          "regional_share": 0.03,
+          "vs_national": 0.99
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 10,
-          "regional_share": 0.0114,
-          "vs_national": 0.88
+          "count": 11,
+          "regional_share": 0.0118,
+          "vs_national": 0.98
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 10,
-          "regional_share": 0.0114,
-          "vs_national": 1.41
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 4,
-          "regional_share": 0.0046,
-          "vs_national": 0.57
+          "count": 12,
+          "regional_share": 0.0129,
+          "vs_national": 1.6
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 8,
+          "regional_share": 0.0086,
+          "vs_national": 1.29
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
@@ -2332,25 +2332,17 @@
           "term": "Hantverk",
           "count": 1,
           "regional_share": 0.0011,
-          "vs_national": 0.31
+          "vs_national": 0.28
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
           "count": 2,
-          "regional_share": 0.0023,
-          "vs_national": 1.23
+          "regional_share": 0.0021,
+          "vs_national": 1.24
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 851,
-          "top_field": {
-            "term": "Yrken med teknisk inriktning",
-            "vs_national": 1.5
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 892,
@@ -2374,164 +2366,164 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 2.19
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 932,
+          "top_field": {
+            "term": "Yrken med teknisk inriktning",
+            "vs_national": 1.99
+          }
         }
       ]
     },
     {
       "concept_id": "xTCk_nT5_Zjm",
       "term": "Örebro län",
-      "total_ads": 1221,
+      "total_ads": 1262,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 214,
-          "regional_share": 0.1753,
-          "vs_national": 1.01
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 224,
-          "regional_share": 0.1835,
-          "vs_national": 1.11
+          "count": 228,
+          "regional_share": 0.1807,
+          "vs_national": 1.06
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 118,
+          "regional_share": 0.0935,
+          "vs_national": 1.03
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 114,
-          "regional_share": 0.0934,
-          "vs_national": 1.05
+          "count": 129,
+          "regional_share": 0.1022,
+          "vs_national": 1.13
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 63,
-          "regional_share": 0.0516,
-          "vs_national": 0.66
+          "count": 76,
+          "regional_share": 0.0602,
+          "vs_national": 0.75
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 99,
+          "regional_share": 0.0784,
+          "vs_national": 0.98
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
           "count": 70,
-          "regional_share": 0.0573,
-          "vs_national": 0.9
+          "regional_share": 0.0555,
+          "vs_national": 0.89
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 129,
-          "regional_share": 0.1057,
-          "vs_national": 1.74
+          "count": 131,
+          "regional_share": 0.1038,
+          "vs_national": 1.69
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 68,
+          "regional_share": 0.0539,
+          "vs_national": 0.99
         },
         {
           "concept_id": "ASGV_zcE_bWf",
           "term": "Transport, distribution, lager",
-          "count": 82,
-          "regional_share": 0.0672,
-          "vs_national": 1.23
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 57,
-          "regional_share": 0.0467,
-          "vs_national": 0.94
+          "count": 91,
+          "regional_share": 0.0721,
+          "vs_national": 1.37
         },
         {
           "concept_id": "bh3H_Y3h_5eD",
           "term": "Chefer och verksamhetsledare",
           "count": 60,
-          "regional_share": 0.0491,
-          "vs_national": 1.0
+          "regional_share": 0.0475,
+          "vs_national": 0.99
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 58,
+          "regional_share": 0.046,
+          "vs_national": 0.96
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
-          "count": 67,
-          "regional_share": 0.0549,
-          "vs_national": 1.14
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 66,
-          "regional_share": 0.0541,
-          "vs_national": 1.13
+          "count": 64,
+          "regional_share": 0.0507,
+          "vs_national": 1.07
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 43,
-          "regional_share": 0.0352,
-          "vs_national": 0.79
+          "count": 46,
+          "regional_share": 0.0365,
+          "vs_national": 0.8
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
           "count": 19,
-          "regional_share": 0.0156,
-          "vs_national": 0.53
+          "regional_share": 0.0151,
+          "vs_national": 0.49
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 20,
-          "regional_share": 0.0164,
-          "vs_national": 1.26
+          "count": 22,
+          "regional_share": 0.0174,
+          "vs_national": 1.45
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 11,
-          "regional_share": 0.009,
-          "vs_national": 1.12
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 9,
-          "regional_share": 0.0074,
-          "vs_national": 0.92
+          "count": 8,
+          "regional_share": 0.0063,
+          "vs_national": 0.79
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 10,
-          "regional_share": 0.0082,
-          "vs_national": 1.23
+          "count": 11,
+          "regional_share": 0.0087,
+          "vs_national": 1.31
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 7,
-          "regional_share": 0.0057,
-          "vs_national": 0.98
+          "count": 6,
+          "regional_share": 0.0048,
+          "vs_national": 0.79
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 4,
-          "regional_share": 0.0033,
-          "vs_national": 0.9
+          "count": 5,
+          "regional_share": 0.004,
+          "vs_national": 1.04
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
           "count": 1,
           "regional_share": 0.0008,
-          "vs_national": 0.44
+          "vs_national": 0.46
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1095,
-          "top_field": {
-            "term": "Yrken med teknisk inriktning",
-            "vs_national": 1.86
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1164,
@@ -2555,139 +2547,147 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 1.74
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1262,
+          "top_field": {
+            "term": "Yrken med teknisk inriktning",
+            "vs_national": 1.69
+          }
         }
       ]
     },
     {
       "concept_id": "G6DV_fKE_Viz",
       "term": "Västmanlands län",
-      "total_ads": 1132,
+      "total_ads": 1106,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 100,
-          "regional_share": 0.0883,
-          "vs_national": 0.51
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 183,
-          "regional_share": 0.1617,
-          "vs_national": 0.98
+          "count": 181,
+          "regional_share": 0.1637,
+          "vs_national": 0.96
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 97,
+          "regional_share": 0.0877,
+          "vs_national": 0.97
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 103,
-          "regional_share": 0.091,
-          "vs_national": 1.02
+          "count": 100,
+          "regional_share": 0.0904,
+          "vs_national": 1.0
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 92,
-          "regional_share": 0.0813,
-          "vs_national": 1.04
+          "count": 91,
+          "regional_share": 0.0823,
+          "vs_national": 1.02
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 46,
+          "regional_share": 0.0416,
+          "vs_national": 0.52
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 71,
-          "regional_share": 0.0627,
+          "count": 67,
+          "regional_share": 0.0606,
           "vs_national": 0.98
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 165,
-          "regional_share": 0.1458,
-          "vs_national": 2.4
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 37,
-          "regional_share": 0.0327,
-          "vs_national": 0.6
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 36,
-          "regional_share": 0.0318,
-          "vs_national": 0.64
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 46,
-          "regional_share": 0.0406,
-          "vs_national": 0.82
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 69,
-          "regional_share": 0.061,
-          "vs_national": 1.27
+          "count": 167,
+          "regional_share": 0.151,
+          "vs_national": 2.46
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 67,
-          "regional_share": 0.0592,
-          "vs_national": 1.24
+          "count": 61,
+          "regional_share": 0.0552,
+          "vs_national": 1.01
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 38,
+          "regional_share": 0.0344,
+          "vs_national": 0.65
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 45,
+          "regional_share": 0.0407,
+          "vs_national": 0.85
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 33,
+          "regional_share": 0.0298,
+          "vs_national": 0.62
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 101,
+          "regional_share": 0.0913,
+          "vs_national": 1.92
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 51,
-          "regional_share": 0.0451,
-          "vs_national": 1.01
+          "count": 57,
+          "regional_share": 0.0515,
+          "vs_national": 1.13
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 39,
-          "regional_share": 0.0345,
-          "vs_national": 1.16
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
           "count": 15,
-          "regional_share": 0.0133,
-          "vs_national": 1.02
+          "regional_share": 0.0136,
+          "vs_national": 1.13
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 8,
-          "regional_share": 0.0071,
-          "vs_national": 0.88
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 13,
-          "regional_share": 0.0115,
-          "vs_national": 1.44
+          "count": 10,
+          "regional_share": 0.009,
+          "vs_national": 1.12
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
           "count": 8,
-          "regional_share": 0.0071,
-          "vs_national": 1.06
+          "regional_share": 0.0072,
+          "vs_national": 1.08
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
           "count": 7,
-          "regional_share": 0.0062,
-          "vs_national": 1.06
+          "regional_share": 0.0063,
+          "vs_national": 1.05
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
@@ -2705,14 +2705,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 975,
-          "top_field": {
-            "term": "Yrken med teknisk inriktning",
-            "vs_national": 2.42
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1004,
@@ -2736,164 +2728,164 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 2.4
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1106,
+          "top_field": {
+            "term": "Yrken med teknisk inriktning",
+            "vs_national": 2.46
+          }
         }
       ]
     },
     {
       "concept_id": "oDpK_oZ2_WYt",
       "term": "Dalarnas län",
-      "total_ads": 1140,
+      "total_ads": 1127,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 90,
-          "regional_share": 0.0789,
-          "vs_national": 0.46
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 223,
-          "regional_share": 0.1956,
-          "vs_national": 1.19
+          "count": 221,
+          "regional_share": 0.1961,
+          "vs_national": 1.15
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 88,
+          "regional_share": 0.0781,
+          "vs_national": 0.86
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 132,
-          "regional_share": 0.1158,
-          "vs_national": 1.3
+          "count": 117,
+          "regional_share": 0.1038,
+          "vs_national": 1.15
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 80,
-          "regional_share": 0.0702,
-          "vs_national": 0.9
+          "count": 90,
+          "regional_share": 0.0799,
+          "vs_national": 0.99
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 69,
+          "regional_share": 0.0612,
+          "vs_national": 0.76
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 37,
-          "regional_share": 0.0325,
-          "vs_national": 0.51
+          "count": 30,
+          "regional_share": 0.0266,
+          "vs_national": 0.43
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 124,
-          "regional_share": 0.1088,
-          "vs_national": 1.79
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 43,
-          "regional_share": 0.0377,
-          "vs_national": 0.69
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 79,
-          "regional_share": 0.0693,
-          "vs_national": 1.4
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 76,
-          "regional_share": 0.0667,
-          "vs_national": 1.35
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 73,
-          "regional_share": 0.064,
-          "vs_national": 1.33
+          "count": 130,
+          "regional_share": 0.1154,
+          "vs_national": 1.88
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 41,
-          "regional_share": 0.036,
-          "vs_national": 0.75
+          "count": 44,
+          "regional_share": 0.039,
+          "vs_national": 0.72
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 44,
+          "regional_share": 0.039,
+          "vs_national": 0.74
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 62,
+          "regional_share": 0.055,
+          "vs_national": 1.14
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 78,
+          "regional_share": 0.0692,
+          "vs_national": 1.44
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 43,
+          "regional_share": 0.0382,
+          "vs_national": 0.8
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 57,
-          "regional_share": 0.05,
-          "vs_national": 1.12
+          "count": 55,
+          "regional_share": 0.0488,
+          "vs_national": 1.07
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 35,
+          "regional_share": 0.0311,
+          "vs_national": 1.02
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 16,
-          "regional_share": 0.014,
-          "vs_national": 1.08
+          "count": 18,
+          "regional_share": 0.016,
+          "vs_national": 1.33
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
           "count": 9,
-          "regional_share": 0.0079,
-          "vs_national": 0.98
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 10,
-          "regional_share": 0.0088,
-          "vs_national": 1.1
+          "regional_share": 0.008,
+          "vs_national": 0.99
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
           "count": 9,
-          "regional_share": 0.0079,
-          "vs_national": 1.18
+          "regional_share": 0.008,
+          "vs_national": 1.2
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 5,
-          "regional_share": 0.0044,
-          "vs_national": 0.75
+          "count": 7,
+          "regional_share": 0.0062,
+          "vs_national": 1.03
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 2,
           "regional_share": 0.0018,
-          "vs_national": 0.48
+          "vs_national": 0.47
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
           "count": 1,
           "regional_share": 0.0009,
-          "vs_national": 0.47
+          "vs_national": 0.51
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1085,
-          "top_field": {
-            "term": "Yrken med social inriktning",
-            "vs_national": 2.1
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1131,
@@ -2917,139 +2909,147 @@
             "term": "Yrken med teknisk inriktning",
             "vs_national": 1.79
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1127,
+          "top_field": {
+            "term": "Yrken med teknisk inriktning",
+            "vs_national": 1.88
+          }
         }
       ]
     },
     {
       "concept_id": "zupA_8Nt_xcD",
       "term": "Gävleborgs län",
-      "total_ads": 856,
+      "total_ads": 865,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 72,
-          "regional_share": 0.0841,
-          "vs_national": 0.49
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 182,
-          "regional_share": 0.2126,
-          "vs_national": 1.29
+          "count": 213,
+          "regional_share": 0.2462,
+          "vs_national": 1.45
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 77,
+          "regional_share": 0.089,
+          "vs_national": 0.98
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 105,
-          "regional_share": 0.1227,
-          "vs_national": 1.38
+          "count": 112,
+          "regional_share": 0.1295,
+          "vs_national": 1.43
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 93,
-          "regional_share": 0.1086,
-          "vs_national": 1.39
+          "count": 90,
+          "regional_share": 0.104,
+          "vs_national": 1.29
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 63,
+          "regional_share": 0.0728,
+          "vs_national": 0.91
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 29,
-          "regional_share": 0.0339,
-          "vs_national": 0.53
+          "count": 23,
+          "regional_share": 0.0266,
+          "vs_national": 0.43
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
           "count": 37,
-          "regional_share": 0.0432,
-          "vs_national": 0.71
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 33,
-          "regional_share": 0.0386,
-          "vs_national": 0.71
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 42,
-          "regional_share": 0.0491,
-          "vs_national": 0.99
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 67,
-          "regional_share": 0.0783,
-          "vs_national": 1.59
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 46,
-          "regional_share": 0.0537,
-          "vs_national": 1.12
+          "regional_share": 0.0428,
+          "vs_national": 0.7
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 33,
-          "regional_share": 0.0386,
-          "vs_national": 0.81
+          "count": 30,
+          "regional_share": 0.0347,
+          "vs_national": 0.64
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 32,
+          "regional_share": 0.037,
+          "vs_national": 0.7
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 59,
+          "regional_share": 0.0682,
+          "vs_national": 1.42
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 35,
+          "regional_share": 0.0405,
+          "vs_national": 0.84
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 39,
+          "regional_share": 0.0451,
+          "vs_national": 0.95
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 33,
-          "regional_share": 0.0386,
-          "vs_national": 0.87
+          "count": 37,
+          "regional_share": 0.0428,
+          "vs_national": 0.94
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 15,
-          "regional_share": 0.0175,
-          "vs_national": 0.59
+          "count": 16,
+          "regional_share": 0.0185,
+          "vs_national": 0.61
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 7,
-          "regional_share": 0.0082,
-          "vs_national": 0.63
+          "count": 9,
+          "regional_share": 0.0104,
+          "vs_national": 0.87
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 8,
-          "regional_share": 0.0093,
-          "vs_national": 1.16
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 5,
-          "regional_share": 0.0058,
-          "vs_national": 0.73
+          "count": 7,
+          "regional_share": 0.0081,
+          "vs_national": 1.01
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 1,
+          "regional_share": 0.0012,
+          "vs_national": 0.17
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 7,
-          "regional_share": 0.0082,
-          "vs_national": 1.4
+          "count": 11,
+          "regional_share": 0.0127,
+          "vs_national": 2.12
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
@@ -3067,14 +3067,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 825,
-          "top_field": {
-            "term": "Pedagogik",
-            "vs_national": 1.65
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 802,
@@ -3098,125 +3090,133 @@
             "term": "Chefer och verksamhetsledare",
             "vs_national": 1.59
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 865,
+          "top_field": {
+            "term": "Kropps- och skönhetsvård",
+            "vs_national": 2.12
+          }
         }
       ]
     },
     {
       "concept_id": "NvUF_SP1_1zo",
       "term": "Västernorrlands län",
-      "total_ads": 1027,
+      "total_ads": 1055,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 69,
-          "regional_share": 0.0672,
-          "vs_national": 0.39
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 309,
-          "regional_share": 0.3009,
-          "vs_national": 1.82
+          "count": 334,
+          "regional_share": 0.3166,
+          "vs_national": 1.86
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 78,
+          "regional_share": 0.0739,
+          "vs_national": 0.82
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 97,
-          "regional_share": 0.0944,
-          "vs_national": 1.06
+          "count": 100,
+          "regional_share": 0.0948,
+          "vs_national": 1.05
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
+          "count": 64,
+          "regional_share": 0.0607,
+          "vs_national": 0.75
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
           "count": 71,
-          "regional_share": 0.0691,
-          "vs_national": 0.88
+          "regional_share": 0.0673,
+          "vs_national": 0.84
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 44,
-          "regional_share": 0.0428,
-          "vs_national": 0.67
+          "count": 35,
+          "regional_share": 0.0332,
+          "vs_national": 0.54
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 79,
-          "regional_share": 0.0769,
-          "vs_national": 1.26
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 27,
-          "regional_share": 0.0263,
-          "vs_national": 0.48
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 40,
-          "regional_share": 0.0389,
-          "vs_national": 0.79
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 74,
-          "regional_share": 0.0721,
-          "vs_national": 1.46
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 39,
-          "regional_share": 0.038,
-          "vs_national": 0.79
+          "count": 76,
+          "regional_share": 0.072,
+          "vs_national": 1.17
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 39,
-          "regional_share": 0.038,
-          "vs_national": 0.8
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 36,
+          "regional_share": 0.0341,
+          "vs_national": 0.65
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 72,
+          "regional_share": 0.0682,
+          "vs_national": 1.42
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 37,
+          "regional_share": 0.0351,
+          "vs_national": 0.73
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 89,
+          "regional_share": 0.0844,
+          "vs_national": 1.78
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 46,
-          "regional_share": 0.0448,
-          "vs_national": 1.01
+          "count": 50,
+          "regional_share": 0.0474,
+          "vs_national": 1.04
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 17,
-          "regional_share": 0.0166,
+          "count": 18,
+          "regional_share": 0.0171,
           "vs_national": 0.56
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 8,
-          "regional_share": 0.0078,
-          "vs_national": 0.6
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 13,
-          "regional_share": 0.0127,
-          "vs_national": 1.57
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 10,
-          "regional_share": 0.0097,
-          "vs_national": 1.22
+          "count": 11,
+          "regional_share": 0.0104,
+          "vs_national": 1.3
         },
         {
           "concept_id": "kJeN_wmw_9wX",
@@ -3228,34 +3228,26 @@
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 1,
-          "regional_share": 0.001,
-          "vs_national": 0.17
+          "count": 2,
+          "regional_share": 0.0019,
+          "vs_national": 0.32
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 1,
-          "regional_share": 0.001,
-          "vs_national": 0.27
+          "count": 2,
+          "regional_share": 0.0019,
+          "vs_national": 0.5
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 1,
-          "regional_share": 0.001,
-          "vs_national": 0.53
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 908,
-          "top_field": {
-            "term": "Hälso- och sjukvård",
-            "vs_national": 1.74
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 926,
@@ -3279,83 +3271,70 @@
             "term": "Hälso- och sjukvård",
             "vs_national": 1.82
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1055,
+          "top_field": {
+            "term": "Hälso- och sjukvård",
+            "vs_national": 1.86
+          }
         }
       ]
     },
     {
       "concept_id": "65Ms_7r1_RTG",
       "term": "Jämtlands län",
-      "total_ads": 633,
+      "total_ads": 628,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 24,
-          "regional_share": 0.0379,
-          "vs_national": 0.22
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 190,
-          "regional_share": 0.3002,
-          "vs_national": 1.82
+          "count": 197,
+          "regional_share": 0.3137,
+          "vs_national": 1.85
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 27,
+          "regional_share": 0.043,
+          "vs_national": 0.47
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 65,
-          "regional_share": 0.1027,
-          "vs_national": 1.15
+          "count": 70,
+          "regional_share": 0.1115,
+          "vs_national": 1.23
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 57,
-          "regional_share": 0.09,
-          "vs_national": 1.15
+          "count": 51,
+          "regional_share": 0.0812,
+          "vs_national": 1.01
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 54,
+          "regional_share": 0.086,
+          "vs_national": 1.07
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 25,
-          "regional_share": 0.0395,
-          "vs_national": 0.62
+          "count": 27,
+          "regional_share": 0.043,
+          "vs_national": 0.69
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 12,
-          "regional_share": 0.019,
-          "vs_national": 0.31
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 19,
-          "regional_share": 0.03,
-          "vs_national": 0.55
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 82,
-          "regional_share": 0.1295,
-          "vs_national": 2.62
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 30,
-          "regional_share": 0.0474,
-          "vs_national": 0.96
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 23,
-          "regional_share": 0.0363,
-          "vs_national": 0.76
+          "count": 21,
+          "regional_share": 0.0334,
+          "vs_national": 0.54
         },
         {
           "concept_id": "wTEr_CBC_bqh",
@@ -3365,60 +3344,81 @@
           "vs_national": 0.0
         },
         {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 16,
+          "regional_share": 0.0255,
+          "vs_national": 0.48
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 28,
+          "regional_share": 0.0446,
+          "vs_national": 0.93
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 82,
+          "regional_share": 0.1306,
+          "vs_national": 2.73
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 18,
+          "regional_share": 0.0287,
+          "vs_national": 0.6
+        },
+        {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 28,
-          "regional_share": 0.0442,
-          "vs_national": 0.99
+          "count": 20,
+          "regional_share": 0.0318,
+          "vs_national": 0.7
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
           "count": 21,
-          "regional_share": 0.0332,
-          "vs_national": 1.12
+          "regional_share": 0.0334,
+          "vs_national": 1.1
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
           "count": 3,
-          "regional_share": 0.0047,
-          "vs_national": 0.37
+          "regional_share": 0.0048,
+          "vs_national": 0.4
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 5,
-          "regional_share": 0.0079,
-          "vs_national": 0.98
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 5,
-          "regional_share": 0.0079,
-          "vs_national": 0.99
+          "count": 6,
+          "regional_share": 0.0096,
+          "vs_national": 1.19
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 5,
-          "regional_share": 0.0079,
-          "vs_national": 1.18
+          "count": 3,
+          "regional_share": 0.0048,
+          "vs_national": 0.72
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 1,
+          "regional_share": 0.0016,
+          "vs_national": 0.27
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
           "count": 3,
-          "regional_share": 0.0047,
-          "vs_national": 1.3
+          "regional_share": 0.0048,
+          "vs_national": 1.25
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
@@ -3429,14 +3429,6 @@
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 584,
-          "top_field": {
-            "term": "Kultur, media, design",
-            "vs_national": 13.95
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 625,
@@ -3460,132 +3452,140 @@
             "term": "Hotell, restaurang, storhushåll",
             "vs_national": 2.62
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 628,
+          "top_field": {
+            "term": "Hotell, restaurang, storhushåll",
+            "vs_national": 2.73
+          }
         }
       ]
     },
     {
       "concept_id": "g5Tt_CAV_zBd",
       "term": "Västerbottens län",
-      "total_ads": 1168,
+      "total_ads": 1145,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 72,
-          "regional_share": 0.0616,
-          "vs_national": 0.36
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 287,
-          "regional_share": 0.2457,
+          "count": 290,
+          "regional_share": 0.2533,
           "vs_national": 1.49
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 77,
+          "regional_share": 0.0672,
+          "vs_national": 0.74
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 122,
-          "regional_share": 0.1045,
-          "vs_national": 1.17
+          "count": 120,
+          "regional_share": 0.1048,
+          "vs_national": 1.16
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 111,
-          "regional_share": 0.095,
-          "vs_national": 1.21
+          "count": 104,
+          "regional_share": 0.0908,
+          "vs_national": 1.13
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 88,
+          "regional_share": 0.0769,
+          "vs_national": 0.96
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 23,
-          "regional_share": 0.0197,
-          "vs_national": 0.31
+          "count": 18,
+          "regional_share": 0.0157,
+          "vs_national": 0.25
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 80,
-          "regional_share": 0.0685,
-          "vs_national": 1.13
-        },
-        {
-          "concept_id": "ASGV_zcE_bWf",
-          "term": "Transport, distribution, lager",
-          "count": 49,
-          "regional_share": 0.042,
-          "vs_national": 0.77
-        },
-        {
-          "concept_id": "ScKy_FHB_7wT",
-          "term": "Hotell, restaurang, storhushåll",
-          "count": 68,
-          "regional_share": 0.0582,
-          "vs_national": 1.18
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 66,
-          "regional_share": 0.0565,
-          "vs_national": 1.14
-        },
-        {
-          "concept_id": "yhCP_AqT_tns",
-          "term": "Installation, drift, underhåll",
-          "count": 50,
-          "regional_share": 0.0428,
-          "vs_national": 0.89
+          "count": 112,
+          "regional_share": 0.0978,
+          "vs_national": 1.59
         },
         {
           "concept_id": "wTEr_CBC_bqh",
           "term": "Industriell tillverkning",
-          "count": 32,
-          "regional_share": 0.0274,
-          "vs_national": 0.57
+          "count": 0,
+          "regional_share": 0.0,
+          "vs_national": 0.0
+        },
+        {
+          "concept_id": "ASGV_zcE_bWf",
+          "term": "Transport, distribution, lager",
+          "count": 44,
+          "regional_share": 0.0384,
+          "vs_national": 0.73
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 57,
+          "regional_share": 0.0498,
+          "vs_national": 1.04
+        },
+        {
+          "concept_id": "ScKy_FHB_7wT",
+          "term": "Hotell, restaurang, storhushåll",
+          "count": 65,
+          "regional_share": 0.0568,
+          "vs_national": 1.18
+        },
+        {
+          "concept_id": "yhCP_AqT_tns",
+          "term": "Installation, drift, underhåll",
+          "count": 56,
+          "regional_share": 0.0489,
+          "vs_national": 1.03
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 61,
-          "regional_share": 0.0522,
-          "vs_national": 1.17
+          "count": 62,
+          "regional_share": 0.0541,
+          "vs_national": 1.19
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 33,
-          "regional_share": 0.0283,
-          "vs_national": 0.95
+          "count": 27,
+          "regional_share": 0.0236,
+          "vs_national": 0.77
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 23,
-          "regional_share": 0.0197,
-          "vs_national": 1.52
+          "count": 16,
+          "regional_share": 0.014,
+          "vs_national": 1.17
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 7,
-          "regional_share": 0.006,
-          "vs_national": 0.74
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 15,
-          "regional_share": 0.0128,
-          "vs_national": 1.61
+          "count": 6,
+          "regional_share": 0.0052,
+          "vs_national": 0.65
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
-          "count": 17,
-          "regional_share": 0.0146,
-          "vs_national": 2.18
+          "count": 24,
+          "regional_share": 0.021,
+          "vs_national": 3.14
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
@@ -3597,27 +3597,19 @@
         {
           "concept_id": "PaxQ_o1G_wWH",
           "term": "Hantverk",
-          "count": 3,
-          "regional_share": 0.0026,
-          "vs_national": 0.71
+          "count": 2,
+          "regional_share": 0.0017,
+          "vs_national": 0.46
         },
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 1,
-          "regional_share": 0.0009,
-          "vs_national": 0.46
+          "count": 2,
+          "regional_share": 0.0017,
+          "vs_national": 1.01
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1083,
-          "top_field": {
-            "term": "Naturvetenskap",
-            "vs_national": 2.79
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1190,
@@ -3641,139 +3633,147 @@
             "term": "Naturvetenskap",
             "vs_national": 2.18
           }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1145,
+          "top_field": {
+            "term": "Naturvetenskap",
+            "vs_national": 3.14
+          }
         }
       ]
     },
     {
       "concept_id": "9hXe_F4g_eTG",
       "term": "Norrbottens län",
-      "total_ads": 1512,
+      "total_ads": 1534,
       "occupation_fields": [
-        {
-          "concept_id": "RPTn_bxG_ExZ",
-          "term": "Försäljning, inköp, marknadsföring",
-          "count": 115,
-          "regional_share": 0.0761,
-          "vs_national": 0.44
-        },
         {
           "concept_id": "NYW6_mP6_vwf",
           "term": "Hälso- och sjukvård",
-          "count": 347,
-          "regional_share": 0.2295,
-          "vs_national": 1.39
+          "count": 353,
+          "regional_share": 0.2301,
+          "vs_national": 1.35
+        },
+        {
+          "concept_id": "RPTn_bxG_ExZ",
+          "term": "Försäljning, inköp, marknadsföring",
+          "count": 108,
+          "regional_share": 0.0704,
+          "vs_national": 0.78
         },
         {
           "concept_id": "GazW_2TU_kJw",
           "term": "Yrken med social inriktning",
-          "count": 286,
-          "regional_share": 0.1892,
-          "vs_national": 2.13
+          "count": 135,
+          "regional_share": 0.088,
+          "vs_national": 0.97
         },
         {
           "concept_id": "MVqp_eS8_kDZ",
           "term": "Pedagogik",
-          "count": 0,
-          "regional_share": 0.0,
-          "vs_national": 0.0
+          "count": 181,
+          "regional_share": 0.118,
+          "vs_national": 1.46
+        },
+        {
+          "concept_id": "X82t_awd_Qyc",
+          "term": "Administration, ekonomi, juridik",
+          "count": 106,
+          "regional_share": 0.0691,
+          "vs_national": 0.86
         },
         {
           "concept_id": "apaJ_2ja_LuF",
           "term": "Data/IT",
-          "count": 47,
-          "regional_share": 0.0311,
-          "vs_national": 0.49
+          "count": 52,
+          "regional_share": 0.0339,
+          "vs_national": 0.55
         },
         {
           "concept_id": "6Hq3_tKo_V57",
           "term": "Yrken med teknisk inriktning",
-          "count": 75,
-          "regional_share": 0.0496,
-          "vs_national": 0.82
+          "count": 76,
+          "regional_share": 0.0495,
+          "vs_national": 0.81
+        },
+        {
+          "concept_id": "wTEr_CBC_bqh",
+          "term": "Industriell tillverkning",
+          "count": 35,
+          "regional_share": 0.0228,
+          "vs_national": 0.42
         },
         {
           "concept_id": "ASGV_zcE_bWf",
           "term": "Transport, distribution, lager",
-          "count": 59,
-          "regional_share": 0.039,
-          "vs_national": 0.71
+          "count": 55,
+          "regional_share": 0.0359,
+          "vs_national": 0.68
+        },
+        {
+          "concept_id": "bh3H_Y3h_5eD",
+          "term": "Chefer och verksamhetsledare",
+          "count": 97,
+          "regional_share": 0.0632,
+          "vs_national": 1.31
         },
         {
           "concept_id": "ScKy_FHB_7wT",
           "term": "Hotell, restaurang, storhushåll",
           "count": 90,
-          "regional_share": 0.0595,
-          "vs_national": 1.2
-        },
-        {
-          "concept_id": "bh3H_Y3h_5eD",
-          "term": "Chefer och verksamhetsledare",
-          "count": 94,
-          "regional_share": 0.0622,
-          "vs_national": 1.26
+          "regional_share": 0.0587,
+          "vs_national": 1.22
         },
         {
           "concept_id": "yhCP_AqT_tns",
           "term": "Installation, drift, underhåll",
-          "count": 106,
-          "regional_share": 0.0701,
-          "vs_national": 1.46
-        },
-        {
-          "concept_id": "wTEr_CBC_bqh",
-          "term": "Industriell tillverkning",
-          "count": 40,
-          "regional_share": 0.0265,
-          "vs_national": 0.55
+          "count": 101,
+          "regional_share": 0.0658,
+          "vs_national": 1.39
         },
         {
           "concept_id": "j7Cq_ZJe_GkT",
           "term": "Bygg och anläggning",
-          "count": 118,
-          "regional_share": 0.078,
-          "vs_national": 1.75
+          "count": 109,
+          "regional_share": 0.0711,
+          "vs_national": 1.56
         },
         {
           "concept_id": "whao_Q6A_ScE",
           "term": "Sanering och renhållning",
-          "count": 26,
-          "regional_share": 0.0172,
-          "vs_national": 0.58
+          "count": 37,
+          "regional_share": 0.0241,
+          "vs_national": 0.79
         },
         {
           "concept_id": "E7hm_BLq_fqZ",
           "term": "Säkerhet och bevakning",
-          "count": 30,
-          "regional_share": 0.0198,
-          "vs_national": 1.53
+          "count": 33,
+          "regional_share": 0.0215,
+          "vs_national": 1.79
         },
         {
           "concept_id": "VuuL_7CH_adj",
           "term": "Naturbruk",
-          "count": 9,
-          "regional_share": 0.006,
-          "vs_national": 0.74
-        },
-        {
-          "concept_id": "9puE_nYg_crq",
-          "term": "Kultur, media, design",
-          "count": 6,
-          "regional_share": 0.004,
-          "vs_national": 0.5
+          "count": 8,
+          "regional_share": 0.0052,
+          "vs_national": 0.65
         },
         {
           "concept_id": "kJeN_wmw_9wX",
           "term": "Naturvetenskap",
           "count": 22,
-          "regional_share": 0.0146,
-          "vs_national": 2.18
+          "regional_share": 0.0143,
+          "vs_national": 2.15
         },
         {
           "concept_id": "Uuf1_GMh_Uvw",
           "term": "Kropps- och skönhetsvård",
-          "count": 5,
-          "regional_share": 0.0033,
-          "vs_national": 0.57
+          "count": 6,
+          "regional_share": 0.0039,
+          "vs_national": 0.65
         },
         {
           "concept_id": "PaxQ_o1G_wWH",
@@ -3785,20 +3785,12 @@
         {
           "concept_id": "bH5L_uXD_ZAX",
           "term": "Militära yrken",
-          "count": 3,
-          "regional_share": 0.002,
-          "vs_national": 1.07
+          "count": 6,
+          "regional_share": 0.0039,
+          "vs_national": 2.27
         }
       ],
       "recent_weeks": [
-        {
-          "week": "2026-W45",
-          "total_ads": 1353,
-          "top_field": {
-            "term": "Militära yrken",
-            "vs_national": 2.4
-          }
-        },
         {
           "week": "2026-W46",
           "total_ads": 1395,
@@ -3821,6 +3813,14 @@
           "top_field": {
             "term": "Naturvetenskap",
             "vs_national": 2.18
+          }
+        },
+        {
+          "week": "2026-W49",
+          "total_ads": 1534,
+          "top_field": {
+            "term": "Militära yrken",
+            "vs_national": 2.27
           }
         }
       ]

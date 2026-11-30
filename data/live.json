@@ -1,162 +1,167 @@
 {
-  "week": "2026-W48",
-  "date": "2026-11-23",
-  "total_ads": 43069,
-  "total_positions": 71743,
-  "remote_ads": 600,
+  "week": "2026-W49",
+  "date": "2026-11-30",
+  "total_ads": 42880,
+  "total_positions": 70989,
+  "remote_ads": 576,
   "remote_by_field": [
     {
       "concept_id": "RPTn_bxG_ExZ",
       "term": "Försäljning, inköp, marknadsföring",
-      "count": 274
+      "count": 263
     },
     {
       "concept_id": "apaJ_2ja_LuF",
       "term": "Data/IT",
-      "count": 103
+      "count": 97
     },
     {
       "concept_id": "NYW6_mP6_vwf",
       "term": "Hälso- och sjukvård",
-      "count": 68
+      "count": 71
     },
     {
       "concept_id": "6Hq3_tKo_V57",
       "term": "Yrken med teknisk inriktning",
-      "count": 62
+      "count": 60
     }
   ],
-  "entry_level_ads": 2786,
+  "entry_level_ads": 2824,
   "entry_by_field": [
     {
       "concept_id": "GazW_2TU_kJw",
       "term": "Yrken med social inriktning",
-      "count": 602
+      "count": 633
     },
     {
       "concept_id": "NYW6_mP6_vwf",
       "term": "Hälso- och sjukvård",
-      "count": 561
+      "count": 596
     },
     {
       "concept_id": "RPTn_bxG_ExZ",
       "term": "Försäljning, inköp, marknadsföring",
-      "count": 359
+      "count": 354
     },
     {
       "concept_id": "MVqp_eS8_kDZ",
       "term": "Pedagogik",
-      "count": 343
+      "count": 345
     },
     {
       "concept_id": "ASGV_zcE_bWf",
       "term": "Transport, distribution, lager",
-      "count": 243
+      "count": 234
     }
   ],
-  "trainee_ads": 18,
+  "trainee_ads": 16,
   "larling_ads": 18,
   "by_occupation_field": [
     {
-      "concept_id": "RPTn_bxG_ExZ",
-      "term": "Försäljning, inköp, marknadsföring",
-      "count": 7737
-    },
-    {
       "concept_id": "NYW6_mP6_vwf",
       "term": "Hälso- och sjukvård",
-      "count": 7388
+      "count": 7582
+    },
+    {
+      "concept_id": "RPTn_bxG_ExZ",
+      "term": "Försäljning, inköp, marknadsföring",
+      "count": 4043
     },
     {
       "concept_id": "GazW_2TU_kJw",
       "term": "Yrken med social inriktning",
-      "count": 3984
+      "count": 4029
     },
     {
       "concept_id": "MVqp_eS8_kDZ",
       "term": "Pedagogik",
-      "count": 3508
+      "count": 3597
+    },
+    {
+      "concept_id": "X82t_awd_Qyc",
+      "term": "Administration, ekonomi, juridik",
+      "count": 3582
     }
   ],
   "by_occupation_group": [
     {
       "concept_id": "sq3e_WVv_Fjd",
       "term": "Personliga assistenter",
-      "count": 1917
+      "count": 1934
     },
     {
       "concept_id": "Z8ci_bBE_tmx",
       "term": "Grundutbildade sjuksköterskor",
-      "count": 1825
-    },
-    {
-      "concept_id": "DJh5_yyF_hEM",
-      "term": "Mjukvaru- och systemutvecklare m.fl.",
-      "count": 1308
+      "count": 1898
     },
     {
       "concept_id": "oXSW_fbY_XrY",
       "term": "Företagssäljare",
-      "count": 1260
+      "count": 1323
+    },
+    {
+      "concept_id": "DJh5_yyF_hEM",
+      "term": "Mjukvaru- och systemutvecklare m.fl.",
+      "count": 1262
     },
     {
       "concept_id": "oQUQ_D11_HPx",
       "term": "Grundskollärare",
-      "count": 984
+      "count": 1011
     }
   ],
   "by_region": [
     {
       "concept_id": "CifL_Rzy_Mku",
       "term": "Stockholms län",
-      "count": 11303
+      "count": 10996
     },
     {
       "concept_id": "zdoY_6u5_Krt",
       "term": "Västra Götalands län",
-      "count": 6821
+      "count": 6902
     },
     {
       "concept_id": "CaRE_1nn_cSU",
       "term": "Skåne län",
-      "count": 4888
+      "count": 4821
     },
     {
       "concept_id": "oLT3_Q9p_3nn",
       "term": "Östergötlands län",
-      "count": 2539
+      "count": 2627
     },
     {
       "concept_id": "MtbE_xWT_eMi",
       "term": "Jönköpings län",
-      "count": 1970
+      "count": 2024
     }
   ],
   "by_municipality": [
     {
       "concept_id": "AvNB_uwa_6n6",
       "term": "Stockholm",
-      "count": 6837
+      "count": 6582
     },
     {
       "concept_id": "PVZL_BQT_XtL",
       "term": "Göteborg",
-      "count": 3322
+      "count": 3283
     },
     {
       "concept_id": "oYPt_yRA_Smm",
       "term": "Malmö",
-      "count": 1708
+      "count": 1657
     },
     {
       "concept_id": "bm2x_1mr_Qhx",
       "term": "Linköping",
-      "count": 1310
+      "count": 1333
     },
     {
       "concept_id": "otaF_bQY_4ZD",
       "term": "Uppsala",
-      "count": 1185
+      "count": 1209
     }
   ]
 }
