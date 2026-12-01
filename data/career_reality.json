@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-30T17:55:40Z",
+  "last_updated": "2026-12-01T22:38:42Z",
   "methodology_version": "career-reality-v1",
   "forecast_model_source": "ml",
   "sources": {
     "live_week": "2026-W49",
     "demand_gap_week": "2026-W49",
     "regional_split_week": "2026-W49",
-    "skill_velocity_updated": "2026-11-01",
-    "forecast_updated": "2026-11-30T17:55:40Z"
+    "skill_velocity_updated": "2026-12-01",
+    "forecast_updated": "2026-12-01T22:38:42Z"
   },
   "regions": [
     {

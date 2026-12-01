@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-01",
-  "weeks_tracked": 43,
+  "last_updated": "2026-12-01",
+  "weeks_tracked": 48,
   "occupation_fields": [
     {
       "term": "Militära yrken",
@@ -21,15 +21,6 @@
       "sample_size": 70592
     },
     {
-      "term": "Yrken med teknisk inriktning",
-      "concept_id": "6Hq3_tKo_V57",
-      "median_lifespan_days": 30,
-      "mean_lifespan_days": 40,
-      "pct_filled_under_7d": 3.4,
-      "pct_open_over_60d": 13.0,
-      "sample_size": 28986
-    },
-    {
       "term": "Data/IT",
       "concept_id": "apaJ_2ja_LuF",
       "median_lifespan_days": 30,
@@ -39,6 +30,15 @@
       "sample_size": 36828
     },
     {
+      "term": "Yrken med teknisk inriktning",
+      "concept_id": "6Hq3_tKo_V57",
+      "median_lifespan_days": 30,
+      "mean_lifespan_days": 40,
+      "pct_filled_under_7d": 3.4,
+      "pct_open_over_60d": 13.0,
+      "sample_size": 28986
+    },
+    {
       "term": "Transport, distribution, lager",
       "concept_id": "ASGV_zcE_bWf",
       "median_lifespan_days": 30,
@@ -46,6 +46,15 @@
       "pct_filled_under_7d": 5.5,
       "pct_open_over_60d": 15.9,
       "sample_size": 28690
+    },
+    {
+      "term": "Installation, drift, underhåll",
+      "concept_id": "yhCP_AqT_tns",
+      "median_lifespan_days": 30,
+      "mean_lifespan_days": 46,
+      "pct_filled_under_7d": 2.8,
+      "pct_open_over_60d": 17.6,
+      "sample_size": 25775
     },
     {
       "term": "Hotell, restaurang, storhushåll",
@@ -73,15 +82,6 @@
       "pct_filled_under_7d": 3.6,
       "pct_open_over_60d": 14.7,
       "sample_size": 20844
-    },
-    {
-      "term": "Installation, drift, underhåll",
-      "concept_id": "yhCP_AqT_tns",
-      "median_lifespan_days": 30,
-      "mean_lifespan_days": 46,
-      "pct_filled_under_7d": 2.8,
-      "pct_open_over_60d": 17.6,
-      "sample_size": 25775
     },
     {
       "term": "Sanering och renhållning",
@@ -156,15 +156,6 @@
       "sample_size": 82703
     },
     {
-      "term": "Administration, ekonomi, juridik",
-      "concept_id": "X82t_awd_Qyc",
-      "median_lifespan_days": 23,
-      "mean_lifespan_days": 38,
-      "pct_filled_under_7d": 4.9,
-      "pct_open_over_60d": 12.2,
-      "sample_size": 62979
-    },
-    {
       "term": "Chefer och verksamhetsledare",
       "concept_id": "bh3H_Y3h_5eD",
       "median_lifespan_days": 23,
@@ -172,6 +163,15 @@
       "pct_filled_under_7d": 3.5,
       "pct_open_over_60d": 9.1,
       "sample_size": 28276
+    },
+    {
+      "term": "Naturvetenskap",
+      "concept_id": "kJeN_wmw_9wX",
+      "median_lifespan_days": 23,
+      "mean_lifespan_days": 32,
+      "pct_filled_under_7d": 2.4,
+      "pct_open_over_60d": 8.2,
+      "sample_size": 5379
     },
     {
       "term": "Pedagogik",
@@ -191,71 +191,71 @@
         "id": "29824618",
         "headline": "Städare i Malmö ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 480,
+        "days_open": 510,
         "region": "Skåne län"
       },
       {
         "id": "29824626",
         "headline": "Städare i Stockholm ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 480,
+        "days_open": 510,
         "region": "Stockholms län"
       },
       {
         "id": "29824638",
         "headline": "Cleaner in Stockholm ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 480,
+        "days_open": 510,
         "region": "Stockholms län"
       },
       {
         "id": "29824645",
         "headline": "Cleaner in Malmö ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 480,
+        "days_open": 510,
         "region": "Skåne län"
       },
       {
         "id": "29824651",
         "headline": "Cleaner in Gothenburg ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 480,
+        "days_open": 510,
         "region": "Västra Götalands län"
       },
       {
         "id": "30334648",
         "headline": "Städare i Göteborg ",
         "occupation_field": "Sanering och renhållning",
-        "days_open": 333,
+        "days_open": 363,
         "region": "Västra Götalands län"
       },
       {
         "id": "30486370",
         "headline": "Leg dietist till Hela Kroppen Fysiocenter  Järfälla",
         "occupation_field": "Hälso- och sjukvård",
-        "days_open": 286,
+        "days_open": 316,
         "region": "Stockholms län"
       },
       {
         "id": "30523189",
         "headline": "PLM Teamcenter",
         "occupation_field": "Data/IT",
-        "days_open": 278,
+        "days_open": 308,
         "region": "—"
       },
       {
-        "id": "30528955",
-        "headline": "Fordonslackerare / Bilplåtslagare",
-        "occupation_field": "Industriell tillverkning",
-        "days_open": 278,
-        "region": "Stockholms län"
+        "id": "30590753",
+        "headline": "Vi söker erfarna socionomer för konsultuppdrag i hela Sverige",
+        "occupation_field": "Yrken med social inriktning",
+        "days_open": 294,
+        "region": "—"
       },
       {
-        "id": "30540329",
-        "headline": "Taxiförare sökes – med giltig taxiförarlegitimation | Västerås",
-        "occupation_field": "Transport, distribution, lager",
-        "days_open": 276,
-        "region": "Västmanlands län"
+        "id": "30697896",
+        "headline": "Herrfrisör sökes",
+        "occupation_field": "Kropps- och skönhetsvård",
+        "days_open": 271,
+        "region": "Stockholms län"
       }
     ]
   },
