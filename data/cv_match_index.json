@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T22:38:42Z",
+  "last_updated": "2026-12-07T17:59:40Z",
   "version": "cv-fit-engine-v2",
   "retrieval": "tf-idf-cosine",
   "domain_label": {
