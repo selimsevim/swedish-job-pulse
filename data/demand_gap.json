@@ -1,19 +1,19 @@
 {
-  "week": "2026-W52",
-  "last_updated": "2026-12-21T13:55:00Z",
+  "week": "2026-W53",
+  "last_updated": "2026-12-28T15:14:22Z",
   "occupations": [
     {
       "concept_id": "UXKZ_3zZ_ipB",
       "term": "Systemanalytiker och IT-arkitekter m.fl.",
-      "ad_count": 1225,
+      "ad_count": 1323,
       "search_count": 5966,
-      "gap_ratio": 0.21,
+      "gap_ratio": 0.22,
       "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "nu7c_QuB_KVQ",
       "term": "Specialistläkare",
-      "ad_count": 703,
+      "ad_count": 701,
       "search_count": 4343,
       "gap_ratio": 0.16,
       "signal": "high_attention_low_demand"
@@ -21,7 +21,7 @@
     {
       "concept_id": "Lzpv_ofL_3H5",
       "term": "Motorfordonsmekaniker och fordonsreparatörer",
-      "ad_count": 768,
+      "ad_count": 773,
       "search_count": 5228,
       "gap_ratio": 0.15,
       "signal": "high_attention_low_demand"
@@ -29,15 +29,24 @@
     {
       "concept_id": "K8yg_U4C_gkY",
       "term": "Ingenjörer och tekniker inom maskinteknik",
-      "ad_count": 849,
+      "ad_count": 914,
       "search_count": 7776,
-      "gap_ratio": 0.11,
+      "gap_ratio": 0.12,
       "signal": "high_attention_low_demand"
+    },
+    {
+      "concept_id": "oXSW_fbY_XrY",
+      "term": "Företagssäljare",
+      "ad_count": 1396,
+      "search_count": 12456,
+      "gap_ratio": 0.11,
+      "signal": "high_attention_low_demand",
+      "previous_gap_ratio": 0.1
     },
     {
       "concept_id": "nDaB_vdy_eAy",
       "term": "Ingenjörer och tekniker inom elektroteknik",
-      "ad_count": 640,
+      "ad_count": 645,
       "search_count": 5670,
       "gap_ratio": 0.11,
       "signal": "high_attention_low_demand"
@@ -45,57 +54,56 @@
     {
       "concept_id": "vaEp_iBS_c5h",
       "term": "Maskinställare och maskinoperatörer, metallarbete",
-      "ad_count": 544,
+      "ad_count": 561,
       "search_count": 4955,
       "gap_ratio": 0.11,
       "signal": "high_attention_low_demand"
     },
     {
-      "concept_id": "oXSW_fbY_XrY",
-      "term": "Företagssäljare",
-      "ad_count": 1303,
-      "search_count": 12456,
+      "concept_id": "Z8ci_bBE_tmx",
+      "term": "Grundutbildade sjuksköterskor",
+      "ad_count": 1818,
+      "search_count": 18805,
       "gap_ratio": 0.1,
       "signal": "high_attention_low_demand",
-      "previous_gap_ratio": 0.1
+      "previous_gap_ratio": 0.09
     },
     {
       "concept_id": "SPYW_7Z1_ShT",
       "term": "Civilingenjörsyrken inom elektroteknik",
-      "ad_count": 417,
+      "ad_count": 423,
       "search_count": 4041,
       "gap_ratio": 0.1,
       "signal": "high_attention_low_demand"
     },
     {
-      "concept_id": "Z8ci_bBE_tmx",
-      "term": "Grundutbildade sjuksköterskor",
-      "ad_count": 1708,
-      "search_count": 18805,
-      "gap_ratio": 0.09,
-      "signal": "high_attention_low_demand",
-      "previous_gap_ratio": 0.09
+      "concept_id": "KttZ_Skc_bMR",
+      "term": "Underhållsmekaniker och maskinreparatörer",
+      "ad_count": 397,
+      "search_count": 4045,
+      "gap_ratio": 0.1,
+      "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "PRQn_9yw_NJA",
       "term": "Civilingenjörsyrken inom maskinteknik",
-      "ad_count": 472,
+      "ad_count": 512,
       "search_count": 5502,
       "gap_ratio": 0.09,
       "signal": "high_attention_low_demand"
     },
     {
-      "concept_id": "KttZ_Skc_bMR",
-      "term": "Underhållsmekaniker och maskinreparatörer",
-      "ad_count": 374,
-      "search_count": 4045,
+      "concept_id": "7mn2_kA9_ftp",
+      "term": "Driftchefer inom bygg, anläggning och gruva",
+      "ad_count": 399,
+      "search_count": 4564,
       "gap_ratio": 0.09,
       "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "sq3e_WVv_Fjd",
       "term": "Personliga assistenter",
-      "ad_count": 1609,
+      "ad_count": 1535,
       "search_count": 19686,
       "gap_ratio": 0.08,
       "signal": "high_attention_low_demand",
@@ -104,24 +112,24 @@
     {
       "concept_id": "DJh5_yyF_hEM",
       "term": "Mjukvaru- och systemutvecklare m.fl.",
-      "ad_count": 1249,
+      "ad_count": 1234,
       "search_count": 15422,
       "gap_ratio": 0.08,
       "signal": "high_attention_low_demand",
       "previous_gap_ratio": 0.08
     },
     {
-      "concept_id": "XeBP_nMe_pXx",
-      "term": "Civilingenjörsyrken inom bygg och anläggning",
-      "ad_count": 469,
-      "search_count": 6161,
-      "gap_ratio": 0.08,
+      "concept_id": "thZP_oR7_WrY",
+      "term": "Ingenjörer och tekniker inom bygg och anläggning",
+      "ad_count": 547,
+      "search_count": 7701,
+      "gap_ratio": 0.07,
       "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "Z6TY_xDf_Yup",
       "term": "Städare",
-      "ad_count": 757,
+      "ad_count": 734,
       "search_count": 17611,
       "gap_ratio": 0.04,
       "signal": "high_attention_low_demand"
@@ -129,7 +137,7 @@
     {
       "concept_id": "BStc_SJh_DKG",
       "term": "Kockar och kallskänkor",
-      "ad_count": 538,
+      "ad_count": 554,
       "search_count": 14640,
       "gap_ratio": 0.04,
       "signal": "high_attention_low_demand"
@@ -137,7 +145,7 @@
     {
       "concept_id": "jY19_knH_MJp",
       "term": "Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering",
-      "ad_count": 1007,
+      "ad_count": 1010,
       "search_count": 28960,
       "gap_ratio": 0.03,
       "signal": "high_attention_low_demand",
@@ -146,7 +154,7 @@
     {
       "concept_id": "tPox_ie4_X9X",
       "term": "Restaurang- och köksbiträden m.fl.",
-      "ad_count": 681,
+      "ad_count": 683,
       "search_count": 25965,
       "gap_ratio": 0.03,
       "signal": "high_attention_low_demand"
@@ -154,7 +162,7 @@
     {
       "concept_id": "3MBw_pDA_P2F",
       "term": "Lastbilsförare m.fl.",
-      "ad_count": 566,
+      "ad_count": 565,
       "search_count": 17877,
       "gap_ratio": 0.03,
       "signal": "high_attention_low_demand"
@@ -162,47 +170,47 @@
     {
       "concept_id": "oQUQ_D11_HPx",
       "term": "Grundskollärare",
-      "ad_count": 821,
+      "ad_count": 837,
       "search_count": 53959,
-      "gap_ratio": 0.02,
-      "signal": "high_attention_low_demand"
-    },
-    {
-      "concept_id": "kLyY_rwr_aJr",
-      "term": "Lager- och terminalpersonal",
-      "ad_count": 575,
-      "search_count": 26623,
-      "gap_ratio": 0.02,
-      "signal": "high_attention_low_demand"
-    },
-    {
-      "concept_id": "YKL2_FCB_1yr",
-      "term": "Butikssäljare, fackhandel",
-      "ad_count": 573,
-      "search_count": 31752,
-      "gap_ratio": 0.02,
-      "signal": "high_attention_low_demand"
-    },
-    {
-      "concept_id": "pok1_ipJ_yzD",
-      "term": "Socialsekreterare",
-      "ad_count": 546,
-      "search_count": 30018,
       "gap_ratio": 0.02,
       "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "vPP6_rsw_dck",
       "term": "Planerare och utredare m.fl.",
-      "ad_count": 545,
+      "ad_count": 640,
       "search_count": 30421,
+      "gap_ratio": 0.02,
+      "signal": "high_attention_low_demand"
+    },
+    {
+      "concept_id": "pok1_ipJ_yzD",
+      "term": "Socialsekreterare",
+      "ad_count": 614,
+      "search_count": 30018,
+      "gap_ratio": 0.02,
+      "signal": "high_attention_low_demand"
+    },
+    {
+      "concept_id": "YKL2_FCB_1yr",
+      "term": "Butikssäljare, fackhandel",
+      "ad_count": 601,
+      "search_count": 31752,
+      "gap_ratio": 0.02,
+      "signal": "high_attention_low_demand"
+    },
+    {
+      "concept_id": "kLyY_rwr_aJr",
+      "term": "Lager- och terminalpersonal",
+      "ad_count": 596,
+      "search_count": 26623,
       "gap_ratio": 0.02,
       "signal": "high_attention_low_demand"
     },
     {
       "concept_id": "BWwk_fYX_S5B",
       "term": "Behandlingsassistenter och socialpedagoger m.fl.",
-      "ad_count": 421,
+      "ad_count": 455,
       "search_count": 25298,
       "gap_ratio": 0.02,
       "signal": "high_attention_low_demand"
@@ -210,7 +218,7 @@
     {
       "concept_id": "LP4Z_ABV_gRm",
       "term": "Undersköterskor, vård- och specialavdelning och mottagning",
-      "ad_count": 378,
+      "ad_count": 413,
       "search_count": 22981,
       "gap_ratio": 0.02,
       "signal": "high_attention_low_demand"
@@ -218,7 +226,7 @@
     {
       "concept_id": "7pz9_eY9_D2s",
       "term": "Vårdare, boendestödjare",
-      "ad_count": 372,
+      "ad_count": 413,
       "search_count": 22027,
       "gap_ratio": 0.02,
       "signal": "high_attention_low_demand"
@@ -226,16 +234,8 @@
     {
       "concept_id": "s1Qk_o98_2o1",
       "term": "Butikssäljare, dagligvaror",
-      "ad_count": 401,
+      "ad_count": 411,
       "search_count": 35413,
-      "gap_ratio": 0.01,
-      "signal": "high_attention_low_demand"
-    },
-    {
-      "concept_id": "pwRH_MT1_8nR",
-      "term": "Kundtjänstpersonal",
-      "ad_count": 369,
-      "search_count": 27152,
       "gap_ratio": 0.01,
       "signal": "high_attention_low_demand"
     }
@@ -243,14 +243,14 @@
   "changes_vs_last_week": [
     {
       "term": "Grundutbildade sjuksköterskor",
-      "change": 0.0
-    },
-    {
-      "term": "Personliga assistenter",
-      "change": 0.0
+      "change": 0.01
     },
     {
       "term": "Företagssäljare",
+      "change": 0.01
+    },
+    {
+      "term": "Personliga assistenter",
       "change": 0.0
     }
   ],

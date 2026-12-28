@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-21T13:55:02Z",
+  "last_updated": "2026-12-28T15:14:24Z",
   "methodology_version": "career-signal-forecast-v1",
   "model_source": "ml",
   "notes": [
-    "Trained HistGradientBoostingRegressor on 736 samples, tested on 184.",
+    "Trained HistGradientBoostingRegressor on 739 samples, tested on 185.",
     "Model does not beat the persistence baseline on count MAE, but is far stronger at calling trend direction, which is what the career advice consumes."
   ],
   "metrics": {
     "horizon_weeks": 4,
-    "n_samples": 920,
+    "n_samples": 924,
     "n_groups_with_history": 394,
     "features": [
       "ad_count_previous_week",
@@ -22,25 +22,25 @@
     ],
     "model": {
       "name": "HistGradientBoostingRegressor",
-      "mae": 259.48,
-      "mape": 22.17,
-      "trend_accuracy": 0.397,
-      "trend_macro_f1": 0.362
+      "mae": 247.81,
+      "mape": 20.59,
+      "trend_accuracy": 0.395,
+      "trend_macro_f1": 0.375
     },
     "baseline_persistence": {
       "name": "last-value (persistence)",
-      "mae": 152.4,
-      "mape": 12.34,
-      "trend_accuracy": 0.473,
-      "trend_macro_f1": 0.214
+      "mae": 154.66,
+      "mape": 12.27,
+      "trend_accuracy": 0.481,
+      "trend_macro_f1": 0.217
     },
     "baseline_moving_average": {
       "name": "4-week moving average",
-      "mae": 172.1,
-      "mape": 13.65
+      "mae": 174.47,
+      "mape": 13.57
     },
-    "n_train": 736,
-    "n_test": 184,
+    "n_train": 739,
+    "n_test": 185,
     "beats_baseline_mae": false,
     "beats_baseline_trend_f1": true
   }
